@@ -8,12 +8,12 @@ Support mainstream air compressors in the market: Atlas, Ingersoll Rand, Sullair
 can either**Factory intranet On-Premise, data does not leave the factory**It can also support cloud based remote viewing of computer web pages and mobile browsers; It is not mandatory to bind Public Cloud and can be integrated with customers' existing MES, ERP, and configuration systems. It is widely used for the renovation of existing air compressors in manufacturing factories and the monitoring of new air compressor stations.
 **2、 Core software functions**
 **2.1 Equipment Overview Dashboard（[air compressor station](https://zhida.zhihu.com/search?content_id=282739737&content_type=Article&match_order=4&q=%E7%A9%BA%E5%8E%8B%E7%AB%99&zhida_source=entity)Overview)**
-![图片](translated_images\空压机站房远程监控联控专用软件系统-群控 开停机顺序控制 - 知乎/img_1.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/72/7278b07fbca37cc5.jpg)
 1. Overview of the air compressor station on a large screen, with multiple air compressors displayed in a centralized and visualized manner. The equipment status is visually distinguished: running, loading, unloading, standby, fault, and maintenance expiration.
 2. Summary statistics: total operating time, total loading time, and online/offline statistics of air compressor stations, comprehensive display of station level exhaust pressure and average temperature.
 3. Equipment map view, which can manage air compressors by workshop and area grouping, and quickly locate abnormal equipment.
 **2.2 Detailed operation data monitoring of a single unit**
-![图片](translated_images\空压机站房远程监控联控专用软件系统-群控 开停机顺序控制 - 知乎/img_2.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/dc/dc2a772292d4ae8e.jpg)
 Real-time reads the native parameters of the air compressor controller without the need for additional installation of a large number of Sensor:
 * Running status: loading, unloading, shutdown, standby mode; Host exhaust pressure and exhaust temperature;
 * Operating hours: total operating hours, loading hours, maintenance timing;
@@ -30,13 +30,13 @@ The software supports single device detail page, refreshing the curve Real-time 
 2. Alarm classification: ordinary reminder, important alarm, emergency fault.
 3. Alarm push method: software pop-up alarm; Support integration with enterprise WeChat and DingTalk message push; Can output alarm signals to the local PLC.
 4. Alarm ledger: Alarm record query, confirmation, closed-loop management, which alarms have been processed and which are pending are clear at a glance.
-![图片](translated_images\空压机站房远程监控联控专用软件系统-群控 开停机顺序控制 - 知乎/img_3.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/90dce419126e535b.jpg)
 **2.5 Maintenance Management Module**
 1. Automatically generate maintenance reminders based on the controller maintenance schedule, including oil content, oil filter, air filter, and lubricant expiration reminders.
 2. Maintenance work order record: Enter maintenance time, replacement parts, maintenance personnel, and establish an electronic ledger for air compressor equipment maintenance.
 3. Early warning of maintenance expiration to avoid damage to the air compressor caused by overdue use.
 **2.6 Energy consumption statistics and analysis of air compression stations**
-![图片](translated_images\空压机站房远程监控联控专用软件系统-群控 开停机顺序控制 - 知乎/img_4.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/d7/d771a62a267637aa.jpg)
 1. Combining external energy meters and compressed air flow meters, calculate the power consumption and gas production of a single air compressor, and calculate the unit cubic energy consumption.
 2. Daily, weekly, and monthly energy consumption reports, exported to Excel for factory energy consumption analysis and energy-saving evaluation.
 3. Statistics on equipment loading rate, identification of idle waste of air compressors, and providing data basis for optimizing air compressor stations.
@@ -58,7 +58,7 @@ For old air compressors: if the controller supports communication ports, it can 
 2. **Software DAQ-GP AMmonitor**  
    Deploy on local servers/industrial computers/cloud servers; Provide web services, PC、 Mobile H5 access; The database stores historical data, alarms, and reports.
 **4、 Typical Project Application Scenarios (Shanghai DAQ-IoT Network Implementation Case)**
-![图片](translated_images\空压机站房远程监控联控专用软件系统-群控 开停机顺序控制 - 知乎/img_5.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ee/ee5580955285637c.jpg)
 1. **Air compressor station renovation project of a mechanical processing plant in Henan Province**  
    There are 6 air compressors on site, with mixed brands (Fusheng, Baoshi, Jaguar) and equipment of different ages. Deploy DAQ-GP-AM Gateway+DAQ-GP-AMMonitor monitoring software for intranet private deployment. Implement remote monitoring of the operating status of air compressors using workshop computers and mobile H5, push notifications for faults, digitize maintenance records, and integrate data with the factory MES system. Resolve the pain point of not being able to monitor multiple brands of air compressors uniformly.
 2. **Jiangsu Auto Parts Manufacturing Factory New Air Compression Station Monitoring Project**  
