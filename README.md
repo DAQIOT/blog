@@ -83,6 +83,7 @@
 - [Automatic timed capture of screen images by instrument camera](https://github.com/DAQIOT/blog/blob/main/docs/Automatic%20timed%20capture%20of%20screen%20images%20by%20instrument%20camera.md)
 - [Bailide Weighing Display Controller Serial Port Wireless Remote Data Acquisition Access Cl](https://github.com/DAQIOT/blog/blob/main/docs/Bailide%20Weighing%20Display%20Controller%20Serial%20Port%20Wireless%20Remote%20Data%20Acquisition%20Access%20Cl.md)
 - [Ball mill intelligent online monitoring system](https://github.com/DAQIOT/blog/blob/main/docs/Ball%20mill%20intelligent%20online%20monitoring%20system.md)
+- [Battery powered WiFi low-power acquisition instrument terminal - automatic sleep and wake](https://github.com/DAQIOT/blog/blob/main/docs/Battery%20powered%20WiFi%20low-power%20acquisition%20instrument%20terminal%20-%20automatic%20sleep%20and%20wake.md)
 - [Battery powered micro power consumption temperature pressure installation and instructions](https://github.com/DAQIOT/blog/blob/main/docs/Battery%20powered%20micro%20power%20consumption%20temperature%20pressure%20installation%20and%20instructions.md)
 - [CNC Machine Tool Tools Data Acquisition](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20Machine%20Tool%20Tools%20Data%20Acquisition.md)
 - [CNC Siemens Mitsubishi Fanuc Machine Tool Data Acquisition Monitoring Parameters Workshop Equipment Internet](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20Siemens%20Mitsubishi%20Fanuc%20Machine%20Tool%20Data%20Acquisition%20Monitoring%20Parameters%20Workshop%20Equipment%20Internet.md)
