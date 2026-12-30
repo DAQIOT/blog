@@ -593,6 +593,7 @@
 - [Round robin control logic table for air compressor online monitoring group control linkage](https://github.com/DAQIOT/blog/blob/main/docs/Round%20robin%20control%20logic%20table%20for%20air%20compressor%20online%20monitoring%20group%20control%20linkage.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
 - [SL651-2014 Hydrological Monitoring Data Communication Protocol Protocol Message Analysis D](https://github.com/DAQIOT/blog/blob/main/docs/SL651-2014%20Hydrological%20Monitoring%20Data%20Communication%20Protocol%20Protocol%20Message%20Analysis%20D.md)
+- [SMT Factory Image Recognition Collection Case](https://github.com/DAQIOT/blog/blob/main/docs/SMT%20Factory%20Image%20Recognition%20Collection%20Case.md)
 - [Safe Operation Days Electronic Display Manual](https://github.com/DAQIOT/blog/blob/main/docs/Safe%20Operation%20Days%20Electronic%20Display%20Manual.md)
 - [Sanjing ABB, Infineon, Delta, Weichuang, and Energy Inverter Wireless Remote Monitoring Io](https://github.com/DAQIOT/blog/blob/main/docs/Sanjing%20ABB%2C%20Infineon%2C%20Delta%2C%20Weichuang%2C%20and%20Energy%20Inverter%20Wireless%20Remote%20Monitoring%20Io.md)
 - [Say goodbye to high-risk inspections! Upgrade Plan for Intelligent Collection of On site I](https://github.com/DAQIOT/blog/blob/main/docs/Say%20goodbye%20to%20high-risk%20inspections%21%20Upgrade%20Plan%20for%20Intelligent%20Collection%20of%20On%20site%20I.md)
