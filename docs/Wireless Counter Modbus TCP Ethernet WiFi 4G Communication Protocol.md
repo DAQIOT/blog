@@ -1,0 +1,3 @@
+<https://zhuanlan.zhihu.com/p/540717411>
+Equipped with theData Acquisitionsoftware, data can be stored in a database and integrated with other systems. Support issuing reset commands through interfaces such as HTTP
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/de/ded3a0b8a63897b0.jpg)![图片](https://picx.zhimg.com/v2-ddc5bfb19dd8303579f2821680c6f583_1440w.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/17/17334c80c602a3a3.jpg)

@@ -746,6 +746,7 @@
 - [Wind turbine power plant monitoring system](https://github.com/DAQIOT/blog/blob/main/docs/Wind%20turbine%20power%20plant%20monitoring%20system.md)
 - [Wind turbine power station Data Acquisition - IEC104 communication Protocol protocol](https://github.com/DAQIOT/blog/blob/main/docs/Wind%20turbine%20power%20station%20Data%20Acquisition%20-%20IEC104%20communication%20Protocol%20protocol.md)
 - [Wired Remote Water Meter System Concentrator](https://github.com/DAQIOT/blog/blob/main/docs/Wired%20Remote%20Water%20Meter%20System%20Concentrator.md)
+- [Wireless Counter Modbus TCP Ethernet WiFi 4G Communication Protocol](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20Counter%20Modbus%20TCP%20Ethernet%20WiFi%204G%20Communication%20Protocol.md)
 - [Wireless Optical Rotation Speed Sensor - Rotating Equipment Monitoring Tool - High Cost Pe](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20Optical%20Rotation%20Speed%20Sensor%20-%20Rotating%20Equipment%20Monitoring%20Tool%20-%20High%20Cost%20Pe.md)
 - [Wireless Sensor List for Building Environment Monitoring Project](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20Sensor%20List%20for%20Building%20Environment%20Monitoring%20Project.md)
 - [Wireless low-power ultra high precision laser rangefinder - Time history curve](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20low-power%20ultra%20high%20precision%20laser%20rangefinder%20-%20Time%20history%20curve.md)
