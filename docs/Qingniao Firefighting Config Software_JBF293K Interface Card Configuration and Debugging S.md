@@ -1,0 +1,30 @@
+<https://zhuanlan.zhihu.com/p/2042946352385094136>
+As a professional provider of IoT, Data Acquisition, and solution, and an expert (professional account) in the industrial Data Acquisition field, daq iot, the technology editor of Shanghai DAQ-IoT website, would like to introduce the following content and sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT data acquisition solutions and an expert (specialist) in[Qingniao Firefighting](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=%E9%9D%92%E9%B8%9F%E6%B6%88%E9%98%B2&zhida_source=entity)Jbf293k configuration software tool interface card technical support service
+As a professional provider of IoT, Data Acquisition, and solution, and an expert (professional account) in the industrial Data Acquisition field, daq iot, the technology editor of Shanghai DAQ-IoT website, would like to introduce the following content and sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT [data acquisition](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=2&q=data+acquisition&zhida_source=entity) solutions and an expert (specialist) in industrial data acquisition, the editor from Shanghai DAQ-IoT Technology Co., Ltd. (daq-iot) introduces the following content here and sincerely welcomes everyone to discuss and exchange ideas.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/c7/c76480784963d263.jpg)
+JBF293K Interface Card Configuration Tool - Data Acquisition IoT
+JBF293K configuration software（[ConfigSoftware\_JBF293K](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=ConfigSoftware_JBF293K&zhida_source=entity)）Function
+1、 Introduction to Software Fundamentals
+JBF293K configuration software Config Software\_JBF293K.exe, is[Aptech Beijing](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=%E5%8C%97%E5%A4%A7%E9%9D%92%E9%B8%9F&zhida_source=entity) JBF293K Fire Communication Interface Card Exclusive PC Debugging and Configuration Tool, adapted to Windows system, specifically used for parameter debugging, communication adaptation, and data forwarding rule setting of this model of fire communication card. It is[Fire alarm host](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=%E6%B6%88%E9%98%B2%E6%8A%A5%E8%AD%A6%E4%B8%BB%E6%9C%BA&zhida_source=entity)Essential debugging software for connecting to third-party platforms and converting serial ports Protocol.
+2、 Core functions
+Communication interface switching configuration
+Support free selection of device input and output communication interfaces, with input options available [CAN0](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=CAN0&zhida_source=entity)、 CAN1 channel, switchable output [RS232](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=RS232&zhida_source=entity)、 RS485 serial port, suitable for different on-site wiring and device docking requirements.
+Customize serial port parameters
+Can be manually set[serial port baud rate](https://zhida.zhihu.com/search?content_id=275671126&content_type=Article&match_order=1&q=%E4%B8%B2%E5%8F%A3%E6%B3%A2%E7%89%B9%E7%8E%87&zhida_source=entity)It provides four commonly used gears: 2400, 4800, 9600, and 115200, with fixed default communication parameters of 8 data bits, 1 stop bit, and no checksum, meeting the communication requirements of the vast majority of fire equipment Protocol.
+Data forwarding rule settings
+Supports switching between two forwarding modes: full information forwarding (synchronizing all fire equipment message data) and only fire alarm information forwarding (pushing only fire alarm data, streamlining transmission content), adapted to different platform requirements.
+Controller number matching setting
+Controller number range can be set from 0-99: When the number is set to 0, the interface card receives CAN communication data from any controller; When set to a specified number of 1-99, only the corresponding controller data is received to accurately match the host device and avoid data crosstalk.
+Adaptation and restoration of device status
+The default factory configuration of the software includes CAN0 input, RS232 output, 9600 baud rate, full information forwarding, universal controller reception, and supports one click recovery of default parameters for easy troubleshooting and device reset.
+Assist in debugging and monitoring
+By coordinating with the device indicator light status, it can assist in troubleshooting CAN channel and 485/232 serial port transmission and reception faults, quickly locating communication interruptions, data loss, and other issues.
+——————————————————————————————————————
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/3b/3b0f1de0eeffc155.jpg)
+Qingniao Protocol converts data and forwards MQTT
+Qingniao Fire Protocol parsing data forwarding software Gateway, TCP/mqtt Protocol docking with third-party software platforms.
+This software (Protocolsystem daq for iiot) supports converting Qingniao Protocol into formats such as MQTT and HTTP, and interfaces with third-party software platforms. Supports transmission through network ports such as WiFi and 4G. industrial data acquisition, the editor from Shanghai DAQ-IoT Technology Co., Ltd. (daq-iot) introduces the following content here and sincerely welcomes everyone to discuss and exchange ideas.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/c7/c76480784963d263.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/3b/3b0f1de0eeffc155.jpg)
+This software (Protocolsystem daq for iiot) supports converting Qingniao Protocol into formats such as MQTT and HTTP, and interfaces with third-party software platforms. Supports transmission through network ports such as WiFi and 4G.
