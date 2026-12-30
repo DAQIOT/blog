@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/1923784734644896607>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/bb/bbfb7adcd58693fd.jpg)
+[Mobile phone back clip - Type I](https://zhida.zhihu.com/search?content_id=259828758&content_type=Article&match_order=1&q=%E6%89%8B%E6%9C%BA%E8%83%8C%E5%A4%B9-I%E5%9E%8B&zhida_source=entity)(Ultra high frequency version) by[Infrared meter reading window](https://zhida.zhihu.com/search?content_id=259828758&content_type=Article&match_order=1&q=%E7%BA%A2%E5%A4%96%E6%8A%84%E8%A1%A8%E7%AA%97%E5%8F%A3&zhida_source=entity)The process of reading virtual and meter addresses. Simulated electric meter[simulation software](https://zhida.zhihu.com/search?content_id=259828758&content_type=Article&match_order=1&q=%E4%BB%BF%E7%9C%9F%E8%BD%AF%E4%BB%B6&zhida_source=entity)The address of the electricity meter can be modified for easy testing
+![图片](https://picx.zhimg.com/v2-030f0ae70d20ad352a23b7cb95d5a33c_1440w.jpg)
