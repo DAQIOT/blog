@@ -1,0 +1,9 @@
+<https://zhuanlan.zhihu.com/p/649850549>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/8e/8e6b2cc8e58d149a.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/c8/c8340cf46abd783f.jpg)
+Operating status and time data: Real-time Operating status, startup time, shutdown time, alarm monitoring (fault time), operating time, idle time;
+Environment and safety: smoke alarm, dust monitoring;
+Cutting equipment: [bar stock](https://zhida.zhihu.com/search?content_id=232541145&content_type=Article&match_order=1&q=%E6%A3%92%E6%96%99&zhida_source=entity)Length, cutting quantity, current processing specifications, equipment failure information; Weaving equipment (15 units): processing quantity of chain links, cumulative processing quantity, current specification data of processing chains, equipment failure information;
+[welding equipment](https://zhida.zhihu.com/search?content_id=232541145&content_type=Article&match_order=1&q=%E7%84%8A%E6%8E%A5%E8%AE%BE%E5%A4%87&zhida_source=entity)Current, flash time, forging speed, forging amount, quantity, current processing specifications, equipment failure information:
+[Heat treatment equipment](https://zhida.zhihu.com/search?content_id=232541145&content_type=Article&match_order=1&q=%E7%83%AD%E5%A4%84%E7%90%86%E8%AE%BE%E5%A4%87&zhida_source=entity)Temperature, insulation time, chain passing speed, current processing specifications, equipment failure information;
+Shot blasting equipment: chain passing speed, equipment failure information
+Stretching equipment: Stretching machine tension, length, current processing specifications, equipment failure information, press (6 units).
