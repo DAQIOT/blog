@@ -64,6 +64,7 @@
 - [AI Smart Eye Terminal - Station Explosion proof Hazardous Area Special](https://github.com/DAQIOT/blog/blob/main/docs/AI%20Smart%20Eye%20Terminal%20-%20Station%20Explosion%20proof%20Hazardous%20Area%20Special.md)
 - [AI meter reading OCR algorithm machine vision reading mechanical instrument](https://github.com/DAQIOT/blog/blob/main/docs/AI%20meter%20reading%20OCR%20algorithm%20machine%20vision%20reading%20mechanical%20instrument.md)
 - [AI video capture remote transmission water-gas meter module](https://github.com/DAQIOT/blog/blob/main/docs/AI%20video%20capture%20remote%20transmission%20water-gas%20meter%20module.md)
+- [AIDA-SEYI Punching Machine-YIN SHEN MACHIY Kikuchi Machinery Manufacturing Co., Ltd. - Pro](https://github.com/DAQIOT/blog/blob/main/docs/AIDA-SEYI%20Punching%20Machine-YIN%20SHEN%20MACHIY%20Kikuchi%20Machinery%20Manufacturing%20Co.%2C%20Ltd.%20-%20Pro.md)
 - [ANSI Meter Summary](https://github.com/DAQIOT/blog/blob/main/docs/ANSI%20Meter%20Summary.md)
 - [After stepping into the pit of energy consumption monitoring in the factory, we finally fo](https://github.com/DAQIOT/blog/blob/main/docs/After%20stepping%20into%20the%20pit%20of%20energy%20consumption%20monitoring%20in%20the%20factory%2C%20we%20finally%20fo.md)
 - [As a senior, is a robotic vacuum cleaner worth buying- Share your real experience and win](https://github.com/DAQIOT/blog/blob/main/docs/As%20a%20senior%2C%20is%20a%20robotic%20vacuum%20cleaner%20worth%20buying-%20Share%20your%20real%20experience%20and%20win.md)
