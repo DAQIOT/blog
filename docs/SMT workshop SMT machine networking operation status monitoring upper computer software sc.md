@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/8406643082>
+As shown in the figure, located at[Yiwu, Zhejiang](https://zhida.zhihu.com/search?content_id=250704071&content_type=Article&match_order=1&q=%E6%B5%99%E6%B1%9F%E4%B9%89%E4%B9%8C&zhida_source=entity)Factory, SMT machine[host computer](https://zhida.zhihu.com/search?content_id=250704071&content_type=Article&match_order=1&q=%E4%B8%8A%E4%BD%8D%E6%9C%BA&zhida_source=entity)Display interface. If you want to obtain the operating data of the SMT machine, you need to contact the SMT machine manufacturer, open authorization, and charge a high price.
+So a compromise solution was adopted by taking timed screenshots to identify software interface data on the screen. We use the instrument professional identification software provided by our company.
+![图片](https://picx.zhimg.com/v2-5c70f5d3747752a81bf937105a9d0ff0_1440w.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/c7/c7e8c8c4b165ab60.jpg)
