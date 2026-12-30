@@ -1,0 +1,11 @@
+<https://zhuanlan.zhihu.com/p/16943623449>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/86/8672daa6ec817bd9.jpg)
+Capable of phase current, voltage[Total active power consumption](https://zhida.zhihu.com/search?content_id=252410580&content_type=Article&match_order=1&q=%E6%80%BB%E6%9C%89%E5%8A%9F%E7%94%B5%E9%87%8F&zhida_source=entity)Total reactive power consumption, equipment shutdown information, fault and over limit alarm information
+2. Collection method
+[Electricity data concentrator](https://zhida.zhihu.com/search?content_id=252410580&content_type=Article&match_order=1&q=%E7%94%B5%E9%87%8F%E6%95%B0%E6%8D%AE%E9%9B%86%E4%B8%AD%E5%99%A8&zhida_source=entity)Can collect data from the monitoring equipment for branch electricity parameters. The success rate of data collection should not be less than 95% of the collection times per month, and data should not be read from the user's on-site system to prevent data tampering. Battery level[information collection](https://zhida.zhihu.com/search?content_id=252410580&content_type=Article&match_order=1&q=%E4%BF%A1%E6%81%AF%E9%87%87%E9%9B%86&zhida_source=entity)The frequency can be adjusted according to regulatory requirements.
+When the monitoring equipment for branch electricity parameters generates abnormal, faulty, or over limit alarms, the equipment actively reports data to the electricity data concentrator Real-time.
+3. Data storage
+The power data concentrator should have[power failure protection](https://zhida.zhihu.com/search?content_id=252410580&content_type=Article&match_order=1&q=%E6%96%AD%E7%94%B5%E4%BF%9D%E6%8A%A4&zhida_source=entity)Function: The stored data will not be lost after power failure, and can be exported through disks, USB drives, storage cards, or specialized software.
+The power data concentrator should be able to store historical data for more than 1 year. On site power monitoring Data Acquisition should ensure data security during transmission and application.
+4. Clock error
+The clock time control has an error of no more than ± 0.5% within 48 hours.
