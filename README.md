@@ -80,6 +80,7 @@
 - [Atlas Copco](https://github.com/DAQIOT/blog/blob/main/docs/Atlas%20Copco.md)
 - [Atlas air compressor Data Acquisition Protocol conversion GatewayRemote Monitoringstart st](https://github.com/DAQIOT/blog/blob/main/docs/Atlas%20air%20compressor%20Data%20Acquisition%20Protocol%20conversion%20GatewayRemote%20Monitoringstart%20st.md)
 - [Atlas-Ingersoll Rand-Pulet-Sullair-Kobelco-Hitachi-Berger-Qiangshi-ENC frequency converter](https://github.com/DAQIOT/blog/blob/main/docs/Atlas-Ingersoll%20Rand-Pulet-Sullair-Kobelco-Hitachi-Berger-Qiangshi-ENC%20frequency%20converter.md)
+- [Automatic timed capture of screen images by instrument camera](https://github.com/DAQIOT/blog/blob/main/docs/Automatic%20timed%20capture%20of%20screen%20images%20by%20instrument%20camera.md)
 - [CNC Machine Tool Tools Data Acquisition](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20Machine%20Tool%20Tools%20Data%20Acquisition.md)
 - [CNC Siemens Mitsubishi Fanuc Machine Tool Data Acquisition Monitoring Parameters Workshop Equipment Internet](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20Siemens%20Mitsubishi%20Fanuc%20Machine%20Tool%20Data%20Acquisition%20Monitoring%20Parameters%20Workshop%20Equipment%20Internet.md)
 - [CNC machine networking Remote Monitoring can collect data parameter types](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20machine%20networking%20Remote%20Monitoring%20can%20collect%20data%20parameter%20types.md)
