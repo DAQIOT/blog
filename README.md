@@ -99,6 +99,7 @@
 - [CNC machine networking Remote Monitoring can collect data parameter types](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20machine%20networking%20Remote%20Monitoring%20can%20collect%20data%20parameter%20types.md)
 - [CNC machine tool punch press Data Acquisition networking system technical solution](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20machine%20tool%20punch%20press%20Data%20Acquisition%20networking%20system%20technical%20solution.md)
 - [CNC wireless USB flash drive - CNC machine tool WIFI remote transmission of NC program for](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20wireless%20USB%20flash%20drive%20-%20CNC%20machine%20tool%20WIFI%20remote%20transmission%20of%20NC%20program%20for.md)
+- [CT induction power wireless transformer](https://github.com/DAQIOT/blog/blob/main/docs/CT%20induction%20power%20wireless%20transformer.md)
 - [CT485 Current Transformer Sensor Transmitter](https://github.com/DAQIOT/blog/blob/main/docs/CT485%20Current%20Transformer%20Sensor%20Transmitter.md)
 - [Camera remote water meter reading, edge AI recognition meter reading device shows great po](https://github.com/DAQIOT/blog/blob/main/docs/Camera%20remote%20water%20meter%20reading%2C%20edge%20AI%20recognition%20meter%20reading%20device%20shows%20great%20po.md)
 - [Cangnan Tianxin Instrument Volume Correction Meter Flow Meter LCD Screen Photo Recognition](https://github.com/DAQIOT/blog/blob/main/docs/Cangnan%20Tianxin%20Instrument%20Volume%20Correction%20Meter%20Flow%20Meter%20LCD%20Screen%20Photo%20Recognition.md)
