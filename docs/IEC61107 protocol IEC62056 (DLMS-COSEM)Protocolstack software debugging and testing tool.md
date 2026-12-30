@@ -1,0 +1,7 @@
+<https://zhuanlan.zhihu.com/p/684819228>
+As a professional provider of IoT, Data Acquisition, and solution, I am a data acquisition IoT editor*daq-iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/9069d8920f9fc669.jpg)
+[IEC61107](https://zhida.zhihu.com/search?content_id=240312254&content_type=Article&match_order=1&q=IEC61107&zhida_source=entity)The predecessor of the communication protocol was EC107, which is a communication protocol published by the International Electrotechnical Commission (IEC) for energy metering, meter reading, and control. Later, the International Electrotechnical Commission revised the numbering scheme for all standards it issued, adding 60000 to the numbering of all standards. Therefore, IEC1107 became IEC61107. In 2002, IEC cancelled IEC61107 and released a new version of the specification IEC62056-21 to replace IEC61107.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/11/11e452ef60a321ef.jpg)
+Read according to IEC61107 protocol
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/39/39bfbc492c92da48.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/9c/9cd7546fe24ab6ba.jpg)
