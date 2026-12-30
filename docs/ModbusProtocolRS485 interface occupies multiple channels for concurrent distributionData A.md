@@ -1,0 +1,12 @@
+<https://zhuanlan.zhihu.com/p/30802675069>
+As a professional provider of IoT, Data Acquisition, and solution, Shucai IoT*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT data collection solutions, daq-iot, the [data acquisition](https://zhida.zhihu.com/search?content_id=255183164&content_type=Article&match_order=1&q=data+acquisition&zhida_source=entity) and IoT editor, will introduce the following content here and sincerely welcome everyone to discuss and communicate.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/cb/cbc259f07f240405.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/b8/b84db5f2cb5b22d4.jpg)
+R5485 bus sharer
+Connect B to B1
+Connect A to A1
+Dark brown connected to A3
+Light brown connected to B3
+Communication wiring explanation: Expand the 485 line (A and B) of the belt controller into two channels (A2, B2) and (A3, B3)
+[DAQ-GP-485HUB](https://zhida.zhihu.com/search?content_id=255183164&content_type=Article&match_order=1&q=DAQ-GP-485HUB&zhida_source=entity)It is an RS485 bus launched byShanghai DAQ-IoT[Multi channel Shared Data Processor](https://zhida.zhihu.com/search?content_id=255183164&content_type=Article&match_order=1&q=%E5%A4%9A%E8%B7%AF%E5%A4%8D%E7%94%A8%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E5%99%A8&zhida_source=entity), is a high-performance communication device designed specifically for data conflicts caused by communication between two hosts and one slave. In practical industrial control and monitoring scenarios, multiple hosts sending requests simultaneously can lead to data conflicts, affecting the stability and reliability of the system. This processor achieves high-speed and stable communication by connecting two hosts and one slave to an RS485 interface. This processor supports multiple types of Protocol, with adjustable baud rates to meet the communication needs of various scenarios. Moreover, the processor also features excellent rail mounting and compact size, making it easy to install and use in limited spaces. In short, this multiplexed RS485 hub is a high-performance and highly reliable industrial equipment that can stably and efficiently solve data conflicts caused by communication between two hosts and one slave, improving the stability and efficiency of the entire system. It is a highly recommended and useful product.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/d4/d4992be4d3939140.jpg)
