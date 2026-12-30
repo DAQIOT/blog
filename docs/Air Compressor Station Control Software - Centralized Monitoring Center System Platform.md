@@ -2,7 +2,7 @@
 as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=281282985&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution professional provider, industrial Data Acquisition expert (professional account), and data acquisition IoT editor daq iot would like to introduce the following content here and sincerely welcome everyone to discuss and exchange ideas.
 As a professional internet of things data acquisition solutions provider, industrial data acquisition experts (professional households), digital internet of things editor daq - iot here to do the following introduction, and sincerely welcome everyone to discuss and exchange.
 **1 Air compressor[Centralized monitoring system](https://zhida.zhihu.com/search?content_id=281282985&content_type=Article&match_order=1&q=%E9%9B%86%E4%B8%AD%E7%9B%91%E6%8E%A7%E7%B3%BB%E7%BB%9F&zhida_source=entity)**
-![图片](translated_images\空压机站房管控软件-集中监控中心系统平台 - 知乎/img_1.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/04/04fc428fb70beddf.jpg)
 **1.1[Centralized monitoring center](https://zhida.zhihu.com/search?content_id=281282985&content_type=Article&match_order=1&q=%E9%9B%86%E4%B8%AD%E7%9B%91%E6%8E%A7%E4%B8%AD%E5%BF%83&zhida_source=entity)**
 Shanghai DAQ-IoT Network Technology R&D[Air compressor station](https://zhida.zhihu.com/search?content_id=281282985&content_type=Article&match_order=1&q=%E7%A9%BA%E5%8E%8B%E6%9C%BA%E7%AB%99&zhida_source=entity)The centralized monitoring center provides a three-level drilling view from "panorama → station building → equipment", and this platform extends its capabilities to multi terminal visualization.
 Panoramic cockpit (large screen): GIS map displays the geographical locations and pipeline connections of three station buildings; The global status panel displays the number of online devices, operating devices, total system gas production, main pipeline pressure, and comprehensive gas electricity ratio; Real-time Alarm scrollbar, energy efficiency dashboard, equipment status matrix, trend curve;
@@ -10,13 +10,13 @@ Station building Real-time monitoring: Display all equipment status, key paramet
 • Device details panel: Depth details of a single device (parameter list, Real-time curve, cumulative running/loading time, maintenance records, alarm history);
 • Network topology diagram: segmented pressure, pressure loss rate, key valve and gas storage tank status of the network;
 Video linkage monitoring: integrated with on-site video cameras, automatic pop-up linkage in case of fault alarm;
-![图片](translated_images\空压机站房管控软件-集中监控中心系统平台 - 知乎/img_2.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/b9/b9385423b02554b8.jpg)
 **1.2 Remote Control Center (Manual Remote Centralized Control)**
 This platform adopts the "manual remote control" mode, where operators remotely control all equipment in the three station buildings through the central control room screen or web management backend. The control instructions are issued by the central platform to the edge Gateway, and then passed through by the edge Gateway[Modbus](https://zhida.zhihu.com/search?content_id=281282985&content_type=Article&match_order=1&q=Modbus&zhida_source=entity) /Hardwired transmission to on-site equipment. The control panel and typical operation process are described as follows:
 Operator login → Select target device → Select control command → Platform secondary confirmation → Edge Gateway execution → Device status confirmation feedback → Operation log recording;
 High risk operations (startup/uninstallation/parameter adjustment) require dual person review (operator+shift leader), and the platform implements this through permission grading;
 If no execution feedback is received within 30 seconds after the instruction is issued, it will automatically roll back and raise an alarm.
-![图片](translated_images\空压机站房管控软件-集中监控中心系统平台 - 知乎/img_3.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/17/1726f071aab386ce.jpg)
 **1.2.1 Safety interlock mechanism for manual remote control**
 | protection mechanism | implementation method | Explanation |
 | --- | --- | --- |
@@ -59,10 +59,10 @@ Basic capabilities such as user and permission management, device model manageme
 **2 [Energy consumption monitoring and analysis](https://zhida.zhihu.com/search?content_id=281282985&content_type=Article&match_order=1&q=%E8%83%BD%E8%80%97%E7%9B%91%E6%B5%8B%E4%B8%8E%E5%88%86%E6%9E%90&zhida_source=entity)system**
 **2.1 Design Concept**
 The energy consumption monitoring and analysis based on data collection and IoT is the core differentiating ability of this platform from traditional centralized control systems. The design goal is to upgrade from "passive control" to "active energy conservation": Data Acquisition → indicator calculation → diagnostic analysis → optimized control → effect verification to form a complete energy efficiency management loop. The comparison of pressure control effects before and after the transformation can be seen in Figure 7-1, which shows the effect of narrowing the pressure band from 1.0 bar to 0.4 bar before and after the centralized control is put into operation, as well as the significant difference in air compressor power (loading 150 kW/unloading 45 kW) under loading/unloading conditions.
-![图片](translated_images\空压机站房管控软件-集中监控中心系统平台 - 知乎/img_4.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/d9/d968585334e87bac.jpg)
 **Figure 7-1 Comparison of pressure data before and after the operation of iControl centralized control system (replaced by data acquisition IoT centralized control system)**
 Figure 7-1 is from the Ingersoll Rand New iControl centralized control scheme (which can be replaced by the low-cost centralized control scheme of Shanghai DAQ-IoT). Operation case: Before operation, the system pressure band was 6.5~7.5 bar (fluctuation 1.0 bar), and after operation, it stabilized at 6.2~6.6 bar (fluctuation 0.4 bar); The pressure band is reduced by 0.3 bar, and the system energy-saving rate can reach 2.1%. On the basis of using iControl's pressure control capability, this platform further achieves quantitative evaluation through indicators such as gas electricity ratio, specific power, and loading rate.
-![图片](translated_images\空压机站房管控软件-集中监控中心系统平台 - 知乎/img_5.jpg)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ad/ada97e0516402793.jpg)
 **Figure 7-2 Comparison of Air Compressor Loading/Unloading Power (Loading 150 kW/Unloading 45 kW)**
 Figure 7-2 visually illustrates the power difference between the loading and unloading states of the air compressor (typical values of loading 150 kW and unloading 45 kW). The higher the loading rate and the lower the no-load rate, the better the gas to electricity ratio. This comparison provides a quantitative basis for our platform's energy-saving strategies such as reducing frequent loading and unloading and improving loading rates.
 **2.2 Data Acquisition System**
