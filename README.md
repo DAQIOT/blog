@@ -581,6 +581,7 @@
 - [Remote manual triggering with timed camera capture project case](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20manual%20triggering%20with%20timed%20camera%20capture%20project%20case.md)
 - [Remote monitoring and alarm scheme for combustible gases such as CO, natural gas, etc.](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20monitoring%20and%20alarm%20scheme%20for%20combustible%20gases%20such%20as%20CO%2C%20natural%20gas%2C%20etc..md)
 - [Remote monitoring of liquid level in IBC containers for Mexican oilfield chemicals solutio](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20monitoring%20of%20liquid%20level%20in%20IBC%20containers%20for%20Mexican%20oilfield%20chemicals%20solutio.md)
+- [Remote online monitoring scheme for sewage pump station monitoring, including inlet and ou](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20online%20monitoring%20scheme%20for%20sewage%20pump%20station%20monitoring%2C%20including%20inlet%20and%20ou.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
 - [Safe Operation Days Electronic Display Manual](https://github.com/DAQIOT/blog/blob/main/docs/Safe%20Operation%20Days%20Electronic%20Display%20Manual.md)
 - [Screw air compressor controller 4G-WiFi IoT cloud box networking treasure - mobile phone c](https://github.com/DAQIOT/blog/blob/main/docs/Screw%20air%20compressor%20controller%204G-WiFi%20IoT%20cloud%20box%20networking%20treasure%20-%20mobile%20phone%20c.md)
