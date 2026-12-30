@@ -1,0 +1,3 @@
+<https://zhuanlan.zhihu.com/p/590002209>
+Project purpose: through intelligent monitoring hardware, grasp in real time the usage of the group's high-value instruments and equipment, and open an instrument and equipment reservation window for booking the use of high-value equipment
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/4a/4a6569431ca9abe1.jpg)![图片](https://picx.zhimg.com/v2-bb03cfd25470158c4ddc852ee488a544_1440w.jpg)
