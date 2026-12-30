@@ -1,0 +1,9 @@
+<https://zhuanlan.zhihu.com/p/2014721286199334732>
+as[IoTData Acquisitionsolution](https://zhida.zhihu.com/search?content_id=271245112&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88&zhida_source=entity)Professional providers,[Industry IoT](https://zhida.zhihu.com/search?content_id=271245112&content_type=Article&match_order=1&q=%E5%B7%A5%E4%B8%9A%E7%89%A9%E8%81%94%E7%BD%91&zhida_source=entity)Data Acquisition expert (professional account), Shanghai DAQ-IoT website editor [daq-iot](https://zhida.zhihu.com/search?content_id=271245112&content_type=Article&match_order=1&q=daq-iot&zhida_source=entity) Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+As a professional internet of things data acquisition solutions provider, industrial data acquisition experts (professional households), digital internet of things editor daq - iot here to do the following introduction, and sincerely welcome everyone to discuss and exchange.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/66/66df5835dfa354dc.jpg)
+Camera parameters: 5 million pixels~4K pixels
+![图片](https://picx.zhimg.com/v2-a8f677e317e68fa8451e1ed2709abf95_1440w.jpg)
+FTP method for transferring photos
+Input method: manual button signal, button signal or other[discrete signal](https://zhida.zhihu.com/search?content_id=271245112&content_type=Article&match_order=1&q=%E5%BC%80%E5%85%B3%E9%87%8F%E4%BF%A1%E5%8F%B7&zhida_source=entity)
+Daq iot Author: DAQ-[IOT](https://zhida.zhihu.com/search?content_id=271245112&content_type=Article&match_order=1&q=IOT&zhida_source=entity)Data collection IoT [Manually pressing the mechanical button triggers the camera to capture photos. The camera captures 4G/wifi footage](https://link.zhihu.com/?target=https%3A//www.bilibili.com/read/cv44695957/%3Fopus_fallback%3D1) Source: Bilibili
