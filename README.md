@@ -11,6 +11,7 @@
 - [485 interface Modbus Protocol open type DC voltage and current transmitter](https://github.com/DAQIOT/blog/blob/main/docs/485%20interface%20Modbus%20Protocol%20open%20type%20DC%20voltage%20and%20current%20transmitter.md)
 - [485-interface-modbus-protocol-open-type-dc-voltage-and-current-transmitter](https://github.com/DAQIOT/blog/blob/main/docs/485-interface-modbus-protocol-open-type-dc-voltage-and-current-transmitter.md)
 - [4G Infrared Wireless Meter Reading (Meter) Technology, Service, and Supply Standards](https://github.com/DAQIOT/blog/blob/main/docs/4G%20Infrared%20Wireless%20Meter%20Reading%20%28Meter%29%20Technology%2C%20Service%2C%20and%20Supply%20Standards.md)
+- [4G Low Power Solar Powered Wireless Liquid Level Sensor Transmitter Terminal Fire Water Ta](https://github.com/DAQIOT/blog/blob/main/docs/4G%20Low%20Power%20Solar%20Powered%20Wireless%20Liquid%20Level%20Sensor%20Transmitter%20Terminal%20Fire%20Water%20Ta.md)
 - [4G Solar Energy Gateway Low Power Consumption - Thermal Network Water Conservancy Monitoring](https://github.com/DAQIOT/blog/blob/main/docs/4G%20Solar%20Energy%20Gateway%20Low%20Power%20Consumption%20-%20Thermal%20Network%20Water%20Conservancy%20Monitoring.md)
 - [4G Wireless Infrared Meter Reading IEC104 Protocol Upload](https://github.com/DAQIOT/blog/blob/main/docs/4G%20Wireless%20Infrared%20Meter%20Reading%20IEC104%20Protocol%20Upload.md)
 - [4G Wireless Speed Monitor](https://github.com/DAQIOT/blog/blob/main/docs/4G%20Wireless%20Speed%20Monitor.md)
