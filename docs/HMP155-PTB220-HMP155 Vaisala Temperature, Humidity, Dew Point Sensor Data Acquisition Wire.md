@@ -1,0 +1,6 @@
+<https://zhuanlan.zhihu.com/p/717844374>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=247650956&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution is a professional provider, and Daq iot, the editor of IoT, would like to introduce the following content here. We sincerely welcome everyone to discuss and exchange ideas.
+Vaisala's[HUMICAP HMP155](https://zhida.zhihu.com/search?content_id=247650956&content_type=Article&match_order=1&q=HUMICAP+HMP155&zhida_source=entity)It is a plug and play model Sensor that has excellent stability and can maintain good performance even in harsh environments. This probe provides reliable humidity and temperature measurement, designed specifically for demanding outdoor applications.
+The system collection scheme is as follows:
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/04/04fc428fb70beddf.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/3e/3e546e8e8ac3bcd5.jpg)
+Software Collection Scheme Diagram
