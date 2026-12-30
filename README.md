@@ -572,6 +572,7 @@
 - [Remote Data Acquisition Large Screen Display Technology Solution for Injection Molding Loc](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Data%20Acquisition%20Large%20Screen%20Display%20Technology%20Solution%20for%20Injection%20Molding%20Loc.md)
 - [Remote Electrical Box Monitoring System](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Electrical%20Box%20Monitoring%20System.md)
 - [Remote Intelligent O&M Online Monitoring Solution for Remote Intelligent ](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Intelligent%20O%26M%20Online%20Monitoring%20Solution%20for%20Remote%20Intelligent%20.md)
+- [Remote Measurement Monitoring Terminal Data Acquisition Wireless Remote Transmission Data](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Measurement%20Monitoring%20Terminal%20Data%20Acquisition%20Wireless%20Remote%20Transmission%20Data.md)
 - [Remote Meter Reading and Prepaid System for Data Collection IoT](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Meter%20Reading%20and%20Prepaid%20System%20for%20Data%20Collection%20IoT.md)
 - [Remote manual triggering with timed camera capture project case](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20manual%20triggering%20with%20timed%20camera%20capture%20project%20case.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
