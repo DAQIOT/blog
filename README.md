@@ -569,6 +569,7 @@
 - [Red phase MK6e gateway energy meter EDMI Protocol communication protocol Data Acquisition](https://github.com/DAQIOT/blog/blob/main/docs/Red%20phase%20MK6e%20gateway%20energy%20meter%20EDMI%20Protocol%20communication%20protocol%20Data%20Acquisition.md)
 - [Regarding Modbus, OPCua-da Data Acquisition frequency and rate](https://github.com/DAQIOT/blog/blob/main/docs/Regarding%20Modbus%2C%20OPCua-da%20Data%20Acquisition%20frequency%20and%20rate.md)
 - [Relying on full stack IoT technology to assist small and medium-sized enterprises in digit](https://github.com/DAQIOT/blog/blob/main/docs/Relying%20on%20full%20stack%20IoT%20technology%20to%20assist%20small%20and%20medium-sized%20enterprises%20in%20digit.md)
+- [Remote Data Acquisition Large Screen Display Technology Solution for Injection Molding Loc](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Data%20Acquisition%20Large%20Screen%20Display%20Technology%20Solution%20for%20Injection%20Molding%20Loc.md)
 - [Remote Intelligent O&M Online Monitoring Solution for Remote Intelligent ](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Intelligent%20O%26M%20Online%20Monitoring%20Solution%20for%20Remote%20Intelligent%20.md)
 - [Remote Meter Reading and Prepaid System for Data Collection IoT](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Meter%20Reading%20and%20Prepaid%20System%20for%20Data%20Collection%20IoT.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
