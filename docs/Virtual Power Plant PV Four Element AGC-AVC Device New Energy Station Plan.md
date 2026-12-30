@@ -1,0 +1,25 @@
+<https://zhuanlan.zhihu.com/p/1971638053715044216>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/9f/9f573eecac85f507.jpg)
+[DAQ-GP-VCMT5G](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=DAQ-GP-VCMT5G&zhida_source=entity)Multi in One 5G Fusion Terminal[Shanghai DAQ-IoTNetwork Technology Co., Ltd](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=%E4%B8%8A%E6%B5%B7%E6%95%B0%E9%87%87%E7%89%A9%E8%81%94%E7%BD%91%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&zhida_source=entity)A product launched that integrates 5G communication[Vertical encryption](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=%E7%BA%B5%E5%90%91%E5%8A%A0%E5%AF%86&zhida_source=entity)A control terminal that integrates remote communication and AGC/AVC functions.
+It adopts advanced technology[Embedded LINUX operating system](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=%E5%B5%8C%E5%85%A5%E5%BC%8FLINUX%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F&zhida_source=entity)Flexible modular design, adopting design concepts such as fanless, high performance, low power consumption, and flexible installation. From the aspects of intensive deployment, saving equipment investment costs, and saving installation space, it is a multifunctional and integrated collection and communication device that integrates[5G communication terminal](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=5G+%E9%80%9A%E4%BF%A1%E7%BB%88%E7%AB%AF&zhida_source=entity)The functions of vertical encryption, remote motor, and AGC/AVC control meet the requirement of direct access to the dispatch master station through distributed PV for 380V, 10KV, and above, while simultaneously performing[Automatic power control](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=%E8%87%AA%E5%8A%A8%E5%8A%9F%E7%8E%87%E6%8E%A7%E5%88%B6&zhida_source=entity)It adopts 5G wireless access method for grid connection, which serves as an important supplement to wired access and can achieve[Power Dispatch Center](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=%E7%94%B5%E5%8A%9B%E8%B0%83%E5%BA%A6%E4%B8%AD%E5%BF%83&zhida_source=entity)Unified scheduling of all local power plants and distributedPVto achieve the integration ofdistributed PV power stationinto the power system, meeting the requirements of "observability, measurability, adjustability, and controllability" of distributedPV.
+2 Service Philosophy
+Our company solemnly promises:
+You are not only purchasing products, but also receiving meticulous and thoughtful technical support services!!! ( =^\_^= )
+This product only requires ordinary workers to connect and install it on site! No debugging required!
+We provide free remote guidance, remote configuration and debugging services, and send data to the user's designated cloud platform.
+Free consultation service forIoTsolution!
+3 Core advantages of the product
+High performance embedded processor [Cortex-A7](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=Cortex-A7&zhida_source=entity)， 800MHz， Can handle up to 30000 measurement points withReal-time;
+512MB memory, 8GB eMMC storage;
+Industrial grade design, operating temperature: -40~75 ℃;
+Hardwareand software dual watchdog ensure stable and reliable operation of the system;
+Supporting multiple industrial and power communication protocols, please refer to the "Multi in One 5G Fusion Terminal Protocol Library List" for details;
+Support local/remote visual management, communication debugging, control, etc;
+Support 5G communication, routing, VPN，NAT；
+Built in micro vertical encryption authentication module;
+Remote communication capability, supporting AGC/AVC control functions.
+Supports Edge Computing capability and supports Python secondary development.
+Support data storage and resume from storage breakpoints.
+4 main functions
+4.1Data Acquisition
+The product supports multiple types ofProtocoldevices, corresponding toProtocolsupporting over 300 types of communication including industrial, power, and environmental industries, such as MODBUS/[CDT](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=CDT&zhida_source=entity)/101/102/103/104/IEC61850/GOOSE/DLT645/[MQTT](https://zhida.zhihu.com/search?content_id=266260201&content_type=Article&match_order=1&q=MQTT&zhida_source=entity)/HTTP, etc., meet various on-site needs. In the new energy industry, we have accumulated various inverter communication Protocol, supporting data reading, remote switching, remote adjustment of inverter active and reactive power, power factor, voltage regulation, etc.
