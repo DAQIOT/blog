@@ -1,0 +1,9 @@
+<https://zhuanlan.zhihu.com/p/658479781>
+As a professional provider of IoT, Data Acquisition, and solution, Shucai IoT*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+1. In actual research, it was found that some devices are[Delta](https://zhida.zhihu.com/search?content_id=234457548&content_type=Article&match_order=1&q=%E5%8F%B0%E8%BE%BE&zhida_source=entity)Is the AS series PLC (with mesh port) collecting data?
+The provided equipment list does not include a modified PLC model. Please check if there are any errors in the equipment list information
+2. The premise of the proposed quotation is that the equipment manufacturer cooperates to modify the communication address and slave station number of the PLC. Otherwise, a single Gateway cannot collect multiple PLCs
+If the PLC station number cannot be modified, it can only be collected in a one-to-one manner, which will increase the cost significantly. Based on the existing number of PLCs, it is expected to increase by XX million.
+3、[MES system](https://zhida.zhihu.com/search?content_id=234457548&content_type=Article&match_order=1&q=MES%E7%B3%BB%E7%BB%9F&zhida_source=entity)The docking document was not provided, and the current development fee quotation is only estimated to have a significant difference, possibly two to three thousand yuan. If customized development is needed, it may also be two to three thousand yuan, which needs to be determined based on the document
+The above information is not very meaningful for our on-site research, and we need the factory client to coordinate with the equipment manufacturer and MES manufacturer.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/9069d8920f9fc669.jpg)
