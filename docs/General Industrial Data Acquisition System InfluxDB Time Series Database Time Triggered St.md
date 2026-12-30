@@ -1,0 +1,9 @@
+<https://zhuanlan.zhihu.com/p/1927018000382408320>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/94/949fa05d62545f6d.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/bb/bbbf6c72143d764e.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/df/dfb2a13f24129789.jpg)
+1. Click the add button in the upper right corner of Storage Management - Storage Solutions
+2. choose[influxDB](https://zhida.zhihu.com/search?content_id=260216858&content_type=Article&match_order=1&q=influxDB&zhida_source=entity)Time triggered storage
+3. After entering the connection string, click the confirm button to test the connection
+Sample:
+[http://url=localhost:8086;org=yuhongzhe;bucket=yuhongzhe;token=vJVnTR\_3HFtR1EEXw4NihrCSrx1horp\_tRlYwFILx8XoND5b6VElY6FtcNi0ohNmMAPT43XSSMydbC5IwcKqpw==](https://link.zhihu.com/?target=http%3A//url%3Dlocalhost%3A8086%3Borg%3Dyuhongzhe%3Bbucket%3Dyuhongzhe%3Btoken%3DvJVnTR_3HFtR1EEXw4NihrCSrx1horp_tRlYwFILx8XoND5b6VElY6FtcNi0ohNmMAPT43XSSMydbC5IwcKqpw%3D%3D)
+After successful creation, select the storage driver when creating devices in the future, and check whether to store in the creation factor.
+Automatically create in the database[Dt\_ Device Name](https://zhida.zhihu.com/search?content_id=260216858&content_type=Article&match_order=1&q=dt_%E8%AE%BE%E5%A4%87%E5%90%8D%E7%A7%B0&zhida_source=entity)Write the data in the corresponding data table, and the number of data columns depends on the number of factors collected by a single device,[Val\_factor name](https://zhida.zhihu.com/search?content_id=260216858&content_type=Article&match_order=1&q=val_%E5%9B%A0%E5%AD%90%E5%90%8D%E7%A7%B0&zhida_source=entity)The collected value representing the factor,[Sta\_factor name](https://zhida.zhihu.com/search?content_id=260216858&content_type=Article&match_order=1&q=sta_%E5%9B%A0%E5%AD%90%E5%90%8D%E7%A7%B0&zhida_source=entity)Representing the state value of the factor (optional state not to be stored)
