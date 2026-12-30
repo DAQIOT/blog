@@ -1,0 +1,12 @@
+<https://zhuanlan.zhihu.com/p/663327435>
+In some cases, if the instrument only has one RS485 communication port and there is already a system collecting data, adding a new collection system without processing will inevitably result in bus conflicts.[DAQ-GP-485HUB](https://zhida.zhihu.com/search?content_id=235535160&content_type=Article&match_order=1&q=DAQ-GP-485HUB&zhida_source=entity) The module provides RS485 communication sharing function. Set one of the two RS485 acquisition ports, COM port, as' Communication Sharing 'to connect to the original acquisition system, and the other COM port to connect to the field instrument. This enables the original acquisition system and the newly added acquisition system to share communication and acquisition of this instrument.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/95/953ce16e1a9131b7.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/21/218a1c6e0c3b8537.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/e0/e0b8ddc779ac2e7f.jpg)
+[DAQ-IOT](https://zhida.zhihu.com/search?content_id=235535160&content_type=Article&match_order=1&q=DAQ-IOT&zhida_source=entity)In order to prevent bus data conflicts caused by two hosts accessing the slave at the same time, the siege lions of data acquisition IoT will quickly send the data of the host that receives priority to the slave when receiving instructions from both hosts at the same time. The slave will return the data or switch to the next channel after timeout (if there is a return of data from the slave, it will be returned to the host)
+Our company's relevant dry materials and technical article links, welcome everyone to step on them
+official website：[http://www.daq-iot.com](https://link.zhihu.com/?target=http%3A//www.daq-iot.com)
+Tiktok number: shucai.wulian
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/904744365c8dd76a.jpg)
+Industrial IoT Full Stack Data Acquisition Solution Link：
+[http://www.daq-iot.com/NewsDetail.aspx?ID=214](https://link.zhihu.com/?target=http%3A//www.daq-iot.com/NewsDetail.aspx%3FID%3D214)
+Toutiao account：[https://www.toutiao.com/i7008355015316341281](https://link.zhihu.com/?target=https%3A//www.toutiao.com/i7008355015316341281)
+[CSDN Blog](https://zhida.zhihu.com/search?content_id=235535160&content_type=Article&match_order=1&q=csdn%E5%8D%9A%E5%AE%A2&zhida_source=entity)：[https://blog.csdn.net/qq\_15627707](https://link.zhihu.com/?target=https%3A//blog.csdn.net/qq_15627707)
