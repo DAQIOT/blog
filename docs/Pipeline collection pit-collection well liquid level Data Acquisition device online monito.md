@@ -1,0 +1,9 @@
+<https://zhuanlan.zhihu.com/p/2000596282956337674>
+As a professional provider of IoT, Data Acquisition, and solution, Daq iot, the editor of IoT, would like to introduce the following content and sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT data collection solutions, daq-iot, the [data acquisition](https://zhida.zhihu.com/search?content_id=269777232&content_type=Article&match_order=1&q=data+acquisition&zhida_source=entity) and IoT editor, will introduce the following content here and sincerely welcome everyone to discuss and communicate.
+According to requirements, set up collection pits and wells in certain pipelines[Liquid level Data Acquisition device](https://zhida.zhihu.com/search?content_id=269777232&content_type=Article&match_order=1&q=%E6%B6%B2%E4%BD%8D%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%A3%85%E7%BD%AE&zhida_source=entity)Automatically upload the liquid level data to the system and trigger an alarm when the set alert liquid level is reached. The power supply method is solar energy, and the performance parameters are as follows:
+Liquid level range: 0~5m
+Data acquisition IoT liquid level accuracy level: 0.5% F.S acquisition frequency: 10 minutes/time solar panel power: 4.2W working voltage: 3.6V
+Battery capacity: ≥ 4Ah Communication characteristics: WiFi6/WiFi4 Protection level: [IP65](https://zhida.zhihu.com/search?content_id=269777232&content_type=Article&match_order=1&q=IP65&zhida_source=entity)
+Environmental temperature: -20 ℃ Shanghai data collection environment humidity: 0~99%
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/8d/8d007bf865d4b3d3.jpg)
