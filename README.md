@@ -341,6 +341,7 @@
 - [Intelligent Engineering Workshop Data Acquisition Networking - Data Room Fiber Network Sol](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20Engineering%20Workshop%20Data%20Acquisition%20Networking%20-%20Data%20Room%20Fiber%20Network%20Sol.md)
 - [Intelligent Factory Data Acquisition Find Data Acquisition IoT](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20Factory%20Data%20Acquisition%20Find%20Data%20Acquisition%20IoT.md)
 - [Intelligent Lighting Control Management System - Upper Computer Software](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20Lighting%20Control%20Management%20System%20-%20Upper%20Computer%20Software.md)
+- [Intelligent Low Power IoT Data Acquisition Terminal Standard](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20Low%20Power%20IoT%20Data%20Acquisition%20Terminal%20Standard.md)
 - [Intelligent comprehensive measurement and control device - Thermoelectric protection measu](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20comprehensive%20measurement%20and%20control%20device%20-%20Thermoelectric%20protection%20measu.md)
 - [Intelligent data terminal DAQOIT](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20data%20terminal%20DAQOIT.md)
 - [Intelligent instrument reading device - AI photo reading table OCR recognition algorithm](https://github.com/DAQIOT/blog/blob/main/docs/Intelligent%20instrument%20reading%20device%20-%20AI%20photo%20reading%20table%20OCR%20recognition%20algorithm.md)
