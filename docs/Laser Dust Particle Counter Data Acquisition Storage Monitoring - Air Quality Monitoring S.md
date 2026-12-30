@@ -1,0 +1,3 @@
+<https://zhuanlan.zhihu.com/p/493058227>
+a kind of[Air quality monitoring](https://zhida.zhihu.com/search?content_id=197700222&content_type=Article&match_order=1&q=%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E7%9B%91%E6%8E%A7&zhida_source=entity)The system can support voice broadcasting, LED dot matrix screen playback, computer alarm, mobile alarm, etc., and can be linked with DingTalk Feishu Enterprise WeChat. It can also be used in industries such as electronics, food, and feed.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/57/57c9d13efe4942dc.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/36/360b23aa4eed9851.jpg)
