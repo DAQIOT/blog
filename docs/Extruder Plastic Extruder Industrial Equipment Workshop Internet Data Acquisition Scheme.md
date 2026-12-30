@@ -1,0 +1,12 @@
+<https://zhuanlan.zhihu.com/p/639865058>
+as[IoT](https://zhida.zhihu.com/search?content_id=230322945&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91&zhida_source=entity)Data Acquisition solution Professional provider, data acquisition IoT editor daq iot would like to introduce the following content here, and sincerely welcome everyone to discuss and exchange ideas.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/0d/0d251adc3ca49015.jpg)
+[Plastic extruder](https://zhida.zhihu.com/search?content_id=230322945&content_type=Article&match_order=1&q=%E5%A1%91%E6%96%99%E6%8C%A4%E5%87%BA%E6%9C%BA&zhida_source=entity)The host is[Extruder](https://zhida.zhihu.com/search?content_id=230322945&content_type=Article&match_order=1&q=%E6%8C%A4%E5%A1%91%E6%9C%BA&zhida_source=entity)It consists of an extrusion system, a transmission system, and a heating and cooling system. The extrusion system includes[screw](https://link.zhihu.com/?target=https%3A//baike.baidu.com/item/%25E8%259E%25BA%25E6%259D%2586%3FfromModule%3Dlemma_inlink)、[barrel](https://link.zhihu.com/?target=https%3A//baike.baidu.com/item/%25E6%259C%25BA%25E7%25AD%2592%3FfromModule%3Dlemma_inlink)The hopper, head, and mold are used to plasticize plastic into a uniform melt through an extrusion system, and under the pressure established during this process, it is continuously extruded by the screw head.
+![图片](https://picx.zhimg.com/v2-2233301b553fe7ecbd4c9ff372337df0_1440w.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/38/3853935c5a7035fa.jpg)
+Equipment type:
+Extruder 3 (shower ball extruder 4 (dual color)
+Equipment Type: Daily Bathing Ball Machine, Daily Diamond Shooting Machine, Daily Ultrasonic Wave Machine
+Controller model (PLC model) or picture date LX3V-1412MT National MODEL: SK-070QEBHNC-100A
+Ultrasonic waves (coiler), automatic shuttle machine, slingshot clip, automatic oil spraying line, 45 ton automatic beer machine, equipped with automatic corns machine, fully automatic yarn punching machine, fully automatic warp yarn machine
+Target collection content: production quantity, cycle, operation/shutdown/fault status Operation/shutdown/failure time, equipment parameters, etc
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/0c/0cc25d25139e54ca.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/77/77eeefd13b59f4bb.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/82/82f13c633bf188c6.jpg)
