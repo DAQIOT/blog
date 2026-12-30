@@ -1,0 +1,6 @@
+<https://zhuanlan.zhihu.com/p/1906358434674242698>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/04/04fc428fb70beddf.jpg)
+Data Acquisition: Embedded[Industrial Control Protocol](https://zhida.zhihu.com/search?content_id=257769461&content_type=Article&match_order=1&q=%E5%B7%A5%E6%8E%A7%E5%8D%8F%E8%AE%AE&zhida_source=entity)Support the collection of Data Acquisition from tens of thousands of industrial devices.
+Real-time Computing Engine: Implementing Real-time streaming through C like language scripts and JavaScript 6 syntax scripting language[Edge Computing](https://zhida.zhihu.com/search?content_id=257769461&content_type=Article&match_order=1&q=%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97&zhida_source=entity)Perform a series of complex operations through historical data calculation and analysis, as well as edge automation control.
+Port mapping: Implement interoperability between public and internal network services, protect internal network security through automatic or static port allocation, and provide convenience for external access to internal services.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/94/94def3baa380a55a.jpg)
