@@ -1,0 +1,12 @@
+<https://zhuanlan.zhihu.com/p/682623881>
+as[IoT](https://zhida.zhihu.com/search?content_id=239824407&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91&zhida_source=entity)Data Acquisition solution Professional provider, data acquisition IoT editor **daq-iot** Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas
+Fire equipment model:[Smoke Sensor](https://zhida.zhihu.com/search?content_id=239824407&content_type=Article&match_order=1&q=%E7%83%9F%E9%9B%BE%E4%BC%A0%E6%84%9F%E5%99%A8&zhida_source=entity) Model: JTY-GD-JBF5100
+[Temperature Sensor](https://zhida.zhihu.com/search?content_id=239824407&content_type=Article&match_order=1&q=%E6%B8%A9%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8&zhida_source=entity) Model: JTW-ZD-JBF5110
+Data upload method: HTTP POST encryption
+Data Acquisition After parsing, store the database first, and then upload it to the specified server platform through the database
+The equipment type includes smoke detectors, fire dampers, emergency broadcasts, water flow indicators [audible and visual alarm](https://zhida.zhihu.com/search?content_id=239824407&content_type=Article&match_order=1&q=%E5%A3%B0%E5%85%89%E6%8A%A5%E8%AD%A6%E5%99%A8&zhida_source=entity) Pressure switch DeYan manual alarm sound and light button output module anti
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/6d/6d7788efebd8f7f0.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/52/52b3292acc271680.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/91/910ec00f708f45bd.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/fd/fd3016afdd8443e9.jpg)
+Fire valve temperature sensing emergency broadcast signal valve elevator emergency landing water flow indicator positive pressure fan
+Fireproof door, rolling shutter door, smoke exhaust valve
+Positive pressure wind, smoke exhaust machine pressure switch in module elevator emergency landing fire pump[sprinkler pump](https://zhida.zhihu.com/search?content_id=239824407&content_type=Article&match_order=1&q=%E5%96%B7%E6%B7%8B%E6%B3%B5&zhida_source=entity)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/87/87a0f7de362a960a.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/9069d8920f9fc669.jpg)
