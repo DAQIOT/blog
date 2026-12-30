@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/2065059907120936918>
+Brand:[Shanghai](https://zhida.zhihu.com/search?content_id=279898959&content_type=Article&match_order=1&q=%E4%B8%8A%E6%B5%B7&zhida_source=entity)Data Collection IoT
+Model:[DAQ-GP-Pt100](https://zhida.zhihu.com/search?content_id=279898959&content_type=Article&match_order=1&q=DAQ-GP-Pt100&zhida_source=entity)4G
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/63/6344ad7e9ccdf90d.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/de/de5397ee11cbab13.jpg)![图片](https://picx.zhimg.com/v2-ebc39a8cfeafbcb97557d62eb28842d8_1440w.jpg)
