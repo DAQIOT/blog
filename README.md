@@ -1,5 +1,6 @@
 # blog
 
+- [(Old Version) Packaging and Printing Manufacturing Factory Intelligent Conversion Data Acq](https://github.com/DAQIOT/blog/blob/main/docs/%28Old%20Version%29%20Packaging%20and%20Printing%20Manufacturing%20Factory%20Intelligent%20Conversion%20Data%20Acq.md)
 - [(Type dyeing machine) Digital large screen display board in chemical fiber textile industry factory workshopData AcquisitionCase](https://github.com/DAQIOT/blog/blob/main/docs/%28Type%20dyeing%20machine%29%20Digital%20large%20screen%20display%20board%20in%20chemical%20fiber%20textile%20industry%20factory%20workshopData%20AcquisitionCase.md)
 - [0-5V DC output DC linear analog voltage output open (closed) current transformer](https://github.com/DAQIOT/blog/blob/main/docs/0-5V%20DC%20output%20DC%20linear%20analog%20voltage%20output%20open%20%28closed%29%20current%20transformer.md)
 - [0-5VDC linear analog voltage output open current transformer](https://github.com/DAQIOT/blog/blob/main/docs/0-5VDC%20linear%20analog%20voltage%20output%20open%20current%20transformer.md)
