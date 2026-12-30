@@ -1,0 +1,5 @@
+<https://zhuanlan.zhihu.com/p/653120490>
+4G wireless power outage alarm, supporting local voice alarm and phone, SMS, WeChat[Remote alarm](https://zhida.zhihu.com/search?content_id=233266609&content_type=Article&match_order=1&q=%E8%BF%9C%E7%A8%8B%E6%8A%A5%E8%AD%A6&zhida_source=entity)It can be done according to TCP[MQTT](https://zhida.zhihu.com/search?content_id=233266609&content_type=Article&match_order=1&q=MQTT&zhida_source=entity)、 Connect the HTTP network Protocol to the cloud platform specified by the customer. Provide API interface docking.
+As a professional provider of IoT, Data Acquisition, and solution, Shucai IoT*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+4G wireless power outage alarm, supporting local voice alarm and remote alarm via phone, SMS, and WeChat. It can be connected to the cloud platform specified by the customer through TCP, MQTT, HTTP and other networks Protocol. Provide API interface docking.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/a2/a27ecb7c19e1affb.jpg)
