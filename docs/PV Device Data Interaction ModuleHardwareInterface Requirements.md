@@ -1,0 +1,18 @@
+<https://zhuanlan.zhihu.com/p/695173531>
+of the module[Weak current interface](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=%E5%BC%B1%E7%94%B5%E6%8E%A5%E5%8F%A3&zhida_source=entity)Using 2 × 6 (spacing 2.54mm) double row pins as connectors, the module and[electricity meter](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=%E7%94%B5%E8%83%BD%E8%A1%A8&zhida_source=entity)The schematic diagram of the Hardware interface is shown in Figure 1 (module front view direction), and the interface definition is explained in Table 3. The external sockets and plugs of the module are used[Phoenix terminal](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=%E5%87%A4%E5%87%B0%E7%AB%AF%E5%AD%90&zhida_source=entity)The structure and interface schematic diagram should comply with the requirements of Appendix A. When there is a power failure or short circuit in the module, it should not affect the basic function of the energy meter[485 circuit](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=485%E7%94%B5%E8%B7%AF&zhida_source=entity)Electrical isolation should be carried out from other circuit components.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/48/48367700cade5861.jpg)
+Figure 1 Schematic diagram of module and energy meter interface (module front view direction) Table 3 Definition of module and energy meter pins
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/9069d8920f9fc669.jpg)
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Interface pin number | Signal category | Signal name | Signal direction (for modules) | explain |
+| 1、2 | power supply | VCC | I | Provided by an electric energy meter, the working voltage should meet (5 ± 0.25) V |
+| 3、4 | power ground | [VSS](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=VSS&zhida_source=entity) | - | Power ground, 0.5mm longer than the pins of other signal pins |
+| 5 | signal | TXD | O | The module sends signal pins to the energy meter, and the output of the module is[Leakage opening method](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=%E5%BC%80%E6%BC%8F%E6%96%B9%E5%BC%8F&zhida_source=entity)The norm is[high-impedance state](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=1&q=%E9%AB%98%E9%98%BB%E6%80%81&zhida_source=entity)The low-level current driving capability of the module is ≥ 2mA. The default communication rate is 115200bps |
+| 6 | signal | RXD | I | The module receives communication signal pins from the energy meter, and is generally connected to the positive power supply through a pull-up resistor inside the module |
+| 7 | signal | RST | I | The reset signal input pin is used to reset the module, and the module is usually internally reset through[pull-up resistor](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=2&q=%E4%B8%8A%E6%8B%89%E7%94%B5%E9%98%BB&zhida_source=entity)Connect to a positive power source. Reset signal pulse width not less than 200ms |
+| 8 | signal | COM-RQ | O | Module in place signal (default ground), output, in place for[low level](https://zhida.zhihu.com/search?content_id=242613433&content_type=Article&match_order=2&q=%E4%BD%8E%E7%94%B5%E5%B9%B3&zhida_source=entity) |
+| 9 | Reserved |  |  | Reserved (not used for this module) |
+| 10 | Reserved |  |  | Reserved (not used for this module) |
+| 11 | Reserved |  |  | Reserved (not used for this module) |
+| 12 | Reserved |  |  | Reserved (not used for this module) |
