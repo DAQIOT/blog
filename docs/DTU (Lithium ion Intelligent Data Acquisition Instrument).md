@@ -1,0 +1,14 @@
+<https://zhuanlan.zhihu.com/p/2088289490515317342>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution Professional provider,[Industry IoT](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=%E5%B7%A5%E4%B8%9A%E7%89%A9%E8%81%94%E7%BD%91&zhida_source=entity)Data Acquisition expert (professional account), Shanghai DAQ-IoT Network Technology Co., Ltd. editor daq iot, would like to introduce the following content here and sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT [data acquisition](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=data+acquisition&zhida_source=entity) solutions and an expert specializing in industrial IoT data acquisition, daq-iot, editor of Shanghai Data-Acquisition IoT Technology Co., Ltd., hereby presents the following introduction, and sincerely welcomes discussions and exchanges with all.
+----------------------------------------------------------------------------------------------------------------
+1. Data collection IoT[DTU](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=DTU&zhida_source=entity)(Lithium ion version)[Intelligent Data Acquisition](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=%E6%99%BA%E8%83%BD%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)Instrument)
+2. Pulse acquisition channel: supports access to passive pulse signals from gas meters, measures cumulative gas consumption, and supports anti shake pulse recognition
+3. Supports 4G transmission or RS485 wired transmission, supports [Modbus](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=Modbus&zhida_source=entity)Gas meter standard communication Protocol, directly readable[Intelligent gas meter](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=%E6%99%BA%E8%83%BD%E7%87%83%E6%B0%94%E8%A1%A8&zhida_source=entity)Instantaneous flow, cumulative usage, equipment status
+4. The interface has lightning protection
+5. Working temperature: -25 ℃~+60 ℃
+6. Transmission frequency: upload once a day
+7. Protection level: ≥[IP54](https://zhida.zhihu.com/search?content_id=284587874&content_type=Article&match_order=1&q=IP54&zhida_source=entity)Adapt to gas engine rooms and outdoor meter box environments
+8. Low power industrial Hardware design, resistant to electromagnetic interference
+9. Support single terminal access to 1~multiple gas meters for polling and cyclic collection
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/de/de2dcf89006b9403.jpg)
