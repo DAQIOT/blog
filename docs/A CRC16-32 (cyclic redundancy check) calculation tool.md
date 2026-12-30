@@ -1,0 +1,13 @@
+<https://zhuanlan.zhihu.com/p/468580957>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/14/1410286363e3a9e0.jpg)
+Support polynomial computation[crc-modbus](https://zhida.zhihu.com/search?content_id=192260224&content_type=Article&match_order=1&q=crc-modbus&zhida_source=entity)calculate
+CRC is[Cyclic redundancy check](https://zhida.zhihu.com/search?content_id=192260224&content_type=Article&match_order=1&q=%E5%BE%AA%E7%8E%AF%E5%86%97%E4%BD%99%E6%A0%A1%E9%AA%8C&zhida_source=entity)Cyclic Redundancy Check: It is the most commonly used method in the field of data communication[Error check code](https://zhida.zhihu.com/search?content_id=192260224&content_type=Article&match_order=1&q=%E6%9F%A5%E9%94%99%E6%A0%A1%E9%AA%8C%E7%A0%81&zhida_source=entity)Its feature is that the length of the information field and the verification field can be arbitrarily selected.[Cyclic redundancy check](https://zhida.zhihu.com/search?content_id=192260224&content_type=Article&match_order=1&q=%E5%BE%AA%E7%8E%AF%E5%86%97%E4%BD%99%E6%A3%80%E6%9F%A5&zhida_source=entity)CRC is a data transmission error detection function that performs polynomial calculations on data and attaches the results to the end of the frame. The receiving device also executes similar algorithms to ensure the correctness and integrity of data transmission.
+**Explanation of CRC algorithm parameter model:**  
+NAME: Parameter model name.  
+WIDTH: Width, which is the number of CRC bits.  
+POLY: The abbreviation for the generated item, represented in hexadecimal. For example:[CRC-32](https://zhida.zhihu.com/search?content_id=192260224&content_type=Article&match_order=1&q=CRC-32&zhida_source=entity)That is 0x04C11DB7, ignoring the highest bit "1", which means the complete generated item is 0x104C11DB7.  
+Initiat: This is the initialization preset value of the register (crc) at the beginning of the algorithm, represented in hexadecimal.  
+REFIN: Whether each byte of the test data is bit reversed, True or False.  
+REFOUT: After calculation and before XOR output, whether the entire data is bit reversed, True or False.  
+XOROUT: The calculation result is XORed with this parameter to obtain the final result[CRC value](https://zhida.zhihu.com/search?content_id=192260224&content_type=Article&match_order=1&q=CRC%E5%80%BC&zhida_source=entity)。
+[Related information reference link](https://link.zhihu.com/?target=http%3A//www.daq-iot.com/News.aspx%3FClassID%3D43)
