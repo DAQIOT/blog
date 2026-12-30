@@ -574,6 +574,7 @@
 - [Remote Intelligent O&M Online Monitoring Solution for Remote Intelligent ](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Intelligent%20O%26M%20Online%20Monitoring%20Solution%20for%20Remote%20Intelligent%20.md)
 - [Remote Measurement Monitoring Terminal Data Acquisition Wireless Remote Transmission Data](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Measurement%20Monitoring%20Terminal%20Data%20Acquisition%20Wireless%20Remote%20Transmission%20Data.md)
 - [Remote Meter Reading Scheme for Thermal Power Plant Generator Energy Meter Gateway Data Ac](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Meter%20Reading%20Scheme%20for%20Thermal%20Power%20Plant%20Generator%20Energy%20Meter%20Gateway%20Data%20Ac.md)
+- [Remote Meter Reading System for Electric Meters Based on DLMS and COSEM Protocol - Suitabl](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Meter%20Reading%20System%20for%20Electric%20Meters%20Based%20on%20DLMS%20and%20COSEM%20Protocol%20-%20Suitabl.md)
 - [Remote Meter Reading and Prepaid System for Data Collection IoT](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Meter%20Reading%20and%20Prepaid%20System%20for%20Data%20Collection%20IoT.md)
 - [Remote manual triggering with timed camera capture project case](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20manual%20triggering%20with%20timed%20camera%20capture%20project%20case.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
