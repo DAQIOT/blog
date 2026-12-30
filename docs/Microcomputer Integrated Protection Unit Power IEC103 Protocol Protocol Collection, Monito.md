@@ -1,0 +1,8 @@
+<https://zhuanlan.zhihu.com/p/1895547922810135924>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=256449097&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution Professional provider,[Data Collection IoT](https://zhida.zhihu.com/search?content_id=256449097&content_type=Article&match_order=1&q=%E6%95%B0%E9%87%87%E7%89%A9%E8%81%94%E7%BD%91&zhida_source=entity)*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT data collection solutions, daq-iot, the [data acquisition](https://zhida.zhihu.com/search?content_id=256449097&content_type=Article&match_order=1&q=data+acquisition&zhida_source=entity) and IoT editor, will introduce the following content here and sincerely welcome everyone to discuss and communicate.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ac/ac2ed90421a3b121.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/1c/1c66c19e8b6c2f62.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/71/71bb81f72b996371.jpg)
+[2025-04-11 15:20:30.759] [Recv] 68 2C 2C 68 28 01 2C 07 09 01 01 64 0C 30 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 01 09 16
+Sent: 10 5A 01 5B 16
+Received: 68 42 42 68 28 01 32 1 D 09 01 01 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 70 00 00 65 16
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/8f/8fa96a38503b6f6f.jpg)
