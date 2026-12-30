@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/697504062>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=243131051&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution is a professional provider, and Daq iot, the editor of IoT, would like to introduce the following content here. We sincerely welcome everyone to discuss and exchange ideas.
+a lot of[industrial manufacturing](https://zhida.zhihu.com/search?content_id=243131051&content_type=Article&match_order=1&q=%E5%B7%A5%E4%B8%9A%E5%88%B6%E9%80%A0&zhida_source=entity)In the field, it is necessary to use three color alarm lights to indicate the production status of the equipment. This requires controlling the color of the three color lights to turn on and off.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/6f/6f514bd0b4eae1f3.jpg)
