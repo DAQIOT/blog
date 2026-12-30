@@ -1,0 +1,5 @@
+<https://zhuanlan.zhihu.com/p/507223324>
+A simulated device was tested using TCP connection, ModbusProtocol， The update of a factor takes about 1 second. Cannot be completed within 500 milliseconds.
+2000 bits, assuming they are all floating-point numbers, which means there are 4000 registers. ModbusProtocolcan transmit up to 127 registers at once, so it needs to be divided into 32 segments for transmission. So the maximum transmission time for each segment is 500/32=15ms. Excluding data processing time, each transmission is only 7 milliseconds.
+I'm not sure if the device can respond within 10 milliseconds. Previously, we usually waited for 100 milliseconds.
+If using[serial port](https://zhida.zhihu.com/search?content_id=200848596&content_type=Article&match_order=1&q=%E4%B8%B2%E5%8F%A3&zhida_source=entity)Transmission is impossible.[Baud rate](https://zhida.zhihu.com/search?content_id=200848596&content_type=Article&match_order=1&q=%E6%B3%A2%E7%89%B9%E7%8E%87&zhida_source=entity)Using 9600, a piece of data has 255 bytes, so it takes 212 milliseconds to transmit one piece, far exceeding 7 milliseconds.

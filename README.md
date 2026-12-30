@@ -567,6 +567,7 @@
 - [Railway bridges (including navigation bridges and overpasses) are equipped with an ultra-h](https://github.com/DAQIOT/blog/blob/main/docs/Railway%20bridges%20%28including%20navigation%20bridges%20and%20overpasses%29%20are%20equipped%20with%20an%20ultra-h.md)
 - [Real project case sharing of intelligent centralized control system for air compressor - U](https://github.com/DAQIOT/blog/blob/main/docs/Real%20project%20case%20sharing%20of%20intelligent%20centralized%20control%20system%20for%20air%20compressor%20-%20U.md)
 - [Red phase MK6e gateway energy meter EDMI Protocol communication protocol Data Acquisition](https://github.com/DAQIOT/blog/blob/main/docs/Red%20phase%20MK6e%20gateway%20energy%20meter%20EDMI%20Protocol%20communication%20protocol%20Data%20Acquisition.md)
+- [Regarding Modbus, OPCua-da Data Acquisition frequency and rate](https://github.com/DAQIOT/blog/blob/main/docs/Regarding%20Modbus%2C%20OPCua-da%20Data%20Acquisition%20frequency%20and%20rate.md)
 - [Remote Intelligent O&M Online Monitoring Solution for Remote Intelligent ](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Intelligent%20O%26M%20Online%20Monitoring%20Solution%20for%20Remote%20Intelligent%20.md)
 - [Remote Meter Reading and Prepaid System for Data Collection IoT](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20Meter%20Reading%20and%20Prepaid%20System%20for%20Data%20Collection%20IoT.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
