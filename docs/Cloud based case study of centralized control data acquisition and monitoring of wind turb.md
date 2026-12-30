@@ -1,0 +1,25 @@
+<https://zhuanlan.zhihu.com/p/715562000>
+Project background and requirements
+The project is located in Inner Mongolia Autonomous Region[Tongliao City](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=1&q=%E9%80%9A%E8%BE%BD%E5%B8%82&zhida_source=entity)Kailu County,[Goldwind Technology](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=1&q=%E9%87%91%E9%A3%8E%E7%A7%91%E6%8A%80&zhida_source=entity)The wind power project, consisting of four sets of wind turbine data from Minzhu Village No.1 and No.2, Yangxiufeng Village No.3, and Hongsheng Village No.4 in Kailu County, Tongliao City, needs to be monitored and uploaded to the cloud. The data of each wind turbine corresponding to the project has been integrated into the centralized control server, and the external output is[IEC104Protocol](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=1&q=IEC104%E5%8D%8F%E8%AE%AE&zhida_source=entity)。[Wind turbine](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=2&q=%E9%A3%8E%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84&zhida_source=entity)Data in the original project[Centralized Control Center](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=1&q=%E9%9B%86%E6%8E%A7%E4%B8%AD%E5%BF%83&zhida_source=entity)At the same time as the display, achieve monitoring and viewing on the palm, and meet monitoring requirements such as wind turbine operation status and cloud migration ofData Acquisition.
+Project requirement: It is necessary to implement the collection and cloud platform display of IEC104 Protocol data for 4 sets of units.
+![图片](https://picx.zhimg.com/v2-0d05380d53c5494896029c6dfdc2e077_1440w.jpg)![图片](https://picx.zhimg.com/v2-e973052d348dbe29a6ee9b6c73b888ef_1440w.jpg)
+# 2、 Wind turbine generator set Data Acquisition
+## 2.1 Unit Information
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/b9/b9ab1ebfb967b3a7.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/70/709c61137022cc85.jpg)
+Four sets of wind turbines are distributed across three centralized control servers, and data collection and analysis are carried out based on the IEC104 Protocol point table information.
+## 2.2 Data Acquisition Implementation Process
+Collect IEC104 Protocol data from the unit and upload it to the cloud via 4G wireless method. The collection product used is our company[Communication management machine](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=1&q=%E9%80%9A%E8%AE%AF%E7%AE%A1%E7%90%86%E6%9C%BA&zhida_source=entity)Equipped with general management software for data collection, theHardwareproduct includes: communication host, power adapter, 4G suction cup antenna, etc
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/5b/5bd06a1d1a7eb320.jpg)
+implement[Network topology diagram](https://zhida.zhihu.com/search?content_id=247143656&content_type=Article&match_order=1&q=%E7%BD%91%E7%BB%9C%E6%8B%93%E6%89%91%E5%9B%BE&zhida_source=entity)
+On site, the centralized control server and communication management machine data channel are connected through wired network ports. Based on the data point table information and server IP address information, the collection is implemented using the matching general management software.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ad/addb5bee9c1257b4.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/c8/c85ff2cb56d79f5f.jpg)
+On site installation implementation diagram
+Remote debugging configuration software implemented point table collection testing, achieved local Data Acquisition, successfully collected wind turbine unit data, and verified data correctness. Regarding the operation status of the wind turbine, the simulated values (0-9) represent the transition of the actual operation status (8 operation states) of the wind turbine generator. After successful conversion, configure to display on the cloud platform (synchronized display on the mobile app).
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/81/817d4ebbb00eabbc.jpg)
+Local software collects data and displays it
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/98/98faaa685577cedd.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/52/52b189e312261e03.jpg)
+Simulated values of wind turbine generator system status
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/7a/7a3c12fa3136ed27.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/89/8953c7796c65af67.jpg)
+Conversion of simulated values of wind turbine status to actual status representation
+# Platform data collection results display
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/7e/7e0b91c29e09a7b3.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/37/37a7ace97219cb20.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/50/50cca6e868bbb6bd.jpg)
