@@ -1,0 +1,10 @@
+<https://zhuanlan.zhihu.com/p/1929223425265731025>
+You can create a forwarding channel on Gateway and select forward isolation for Protocol[TCP forwarding](https://zhida.zhihu.com/search?content_id=260483182&content_type=Article&match_order=1&q=TCP%E8%BD%AC%E5%8F%91&zhida_source=entity)(Client)， The interaction frequency is the time interval for data upload, which is recommended to be set to 1 second. It can be appropriately enlarged or reduced, and then the IP address and port number should be filled in (subject to actual situation);
+The range for filling in the measurement point address is 0-65535 (inclusive), which is the same[function code](https://zhida.zhihu.com/search?content_id=260483182&content_type=Article&match_order=1&q=%E5%8A%9F%E8%83%BD%E7%A0%81&zhida_source=entity)of[measurement point](https://zhida.zhihu.com/search?content_id=260483182&content_type=Article&match_order=2&q=%E6%B5%8B%E7%82%B9&zhida_source=entity)The address cannot be duplicated, but for measuring points with different function codes, the address can be duplicated;
+If there are multiple forwarding devices, the measurement point address cannot be duplicated under different forwarding devices. 、
+### New measurement point
+Create a new forwarding test point, forward**function code**Select according to the actual situation, and then fill in the measurement points**address**Keep the other parameters as default;
+Attention  
+The range for filling in the measurement point address is 0-65535 (inclusive). Measurement points with the same function code cannot have duplicate addresses, while measurement points with different function codes can have duplicate addresses;  
+If there are multiple forwarding devices, the measurement point address cannot be duplicated under different forwarding devices.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/f8/f8358812b8503d6f.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/a9/a9f6bbba818b89de.jpg)
