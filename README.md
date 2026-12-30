@@ -585,6 +585,7 @@
 - [Remote monitoring of liquid level in IBC containers for Mexican oilfield chemicals solutio](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20monitoring%20of%20liquid%20level%20in%20IBC%20containers%20for%20Mexican%20oilfield%20chemicals%20solutio.md)
 - [Remote online monitoring scheme for sewage pump station monitoring, including inlet and ou](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20online%20monitoring%20scheme%20for%20sewage%20pump%20station%20monitoring%2C%20including%20inlet%20and%20ou.md)
 - [Remote start stop control scheme for Pulet air compressor- UsingIoTtechnology to make air](https://github.com/DAQIOT/blog/blob/main/docs/Remote%20start%20stop%20control%20scheme%20for%20Pulet%20air%20compressor-%20UsingIoTtechnology%20to%20make%20air.md)
+- [Rockwell PLC CIP Protocol Memory Read and Write Software Testing Tool](https://github.com/DAQIOT/blog/blob/main/docs/Rockwell%20PLC%20CIP%20Protocol%20Memory%20Read%20and%20Write%20Software%20Testing%20Tool.md)
 - [SCADA graphic configuration Gateway](https://github.com/DAQIOT/blog/blob/main/docs/SCADA%20graphic%20configuration%20Gateway.md)
 - [Safe Operation Days Electronic Display Manual](https://github.com/DAQIOT/blog/blob/main/docs/Safe%20Operation%20Days%20Electronic%20Display%20Manual.md)
 - [Screw air compressor controller 4G-WiFi IoT cloud box networking treasure - mobile phone c](https://github.com/DAQIOT/blog/blob/main/docs/Screw%20air%20compressor%20controller%204G-WiFi%20IoT%20cloud%20box%20networking%20treasure%20-%20mobile%20phone%20c.md)
