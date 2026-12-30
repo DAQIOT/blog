@@ -1,0 +1,27 @@
+<https://zhuanlan.zhihu.com/p/1999191573628466187>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution Professional provider,[Industrial Data Acquisition](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=%E5%B7%A5%E4%B8%9A%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)Expert (professional account), Shanghai DAQ-IoT Technology Editor daq iot, would like to introduce the following content here and sincerely welcome everyone to discuss and exchange ideas.
+As a professional internet of things data acquisition solutions provider, industrial data acquisition experts (professional households), digital internet of things editor daq - iot here to do the following introduction, and sincerely welcome everyone to discuss and exchange.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/9c/9c500e9eba6ea2a0.jpg)
+1. Core premise and scope of application of the plan
+1.11.1 Core premises
+Clear equipment ownership: The detection object is owned by the enterprise or authorized for management[Siemens](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=%E8%A5%BF%E9%97%A8%E5%AD%90&zhida_source=entity)Omron touch screen and supporting PLC are strictly prohibited from being used for third-party devices.
+Compliance commitment: Do not use illegal cracking tools, do not tamper with device encryption programs, do not steal non proprietary point tables and control logic, strictly follow[Regulations on the Protection of Computer Software](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=%E3%80%8A%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%BD%AF%E4%BB%B6%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%E3%80%8B&zhida_source=entity)。
+System security guarantee: Backup the existing programs and configurations of the touch screen and PLC before detection to avoid system shutdown and data loss caused by operational errors.
+
+1.21.2 Scope of Application
+Siemens touch screen: KTP1000 Basic DP, MP277, TP series, etc., matched with S7-200, S7-300, S7-400 series PLC, communication Protocol covered[S7 Ethernet Protocol](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=S7%E4%BB%A5%E5%A4%AA%E7%BD%91%E5%8D%8F%E8%AE%AE&zhida_source=entity)、Modbus TCP、[PPI/MPI/DP bus Protocol](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=PPI%2FMPI%2FDP%E6%80%BB%E7%BA%BF%E5%8D%8F%E8%AE%AE&zhida_source=entity)。
+
+
+Omron touch screen: NS series, NT series, etc., matched with CP1L/CP1E/CP1H/CJ1M/CJ2M series PLC, communication Protocol covered[Host LinkProtocol](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=Host+Link%E5%8D%8F%E8%AE%AE&zhida_source=entity)、 FINSProtocol、Modbus RTU/TCP。
+Applicable scenarios: legal maintenance scenarios such as device document loss, employee resignation without handover of location table, system upgrade requiring access to location information, etc., not applicable to illegal cracking of encryption programs.
+
+2. Core detection principle
+The core of this solution adopts the "bus Protocol analysis+Hardware relay detection" mode, relying on industrial grade communication modules（[DAQ-GP-GWRTU series](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=DAQ-GP-GWRTU%E7%B3%BB%E5%88%97&zhida_source=entity)）The bus analysis function, without changing the original system wiring or occupying the PLC programming port, connects to the communication link between the touch screen and PLC, captures the data flow interaction (read/write behavior) between the two, and combines the variable information displayed on the touch screen panel to analyze the correspondence between point addresses and variables, ultimately generating a complete set[point location table](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=3&q=%E7%82%B9%E4%BD%8D%E8%A1%A8&zhida_source=entity)At the same time, compliance testing tools can be used to assist in verification, ensuring the accuracy of point information, without cracking device encryption programs throughout the process, and only analyzing publicly available communication data streams
+3. Preliminary Preparation (General Steps)
+3.13.1 Hardware Preparation
+
+Detection core module: Siemens equipment supporting DAQ-GP-GWRTU-S7200/DAQ-GP-GWRTU-S7300 module; Omron equipment is equipped with DAQ-GP-GWRTU-CP/CJ module (industrial grade design, supports WiFi networking, rail installation, with communication cable).
+Auxiliary equipment: industrial grade[Ethernet switch](https://zhida.zhihu.com/search?content_id=269597413&content_type=Article&match_order=1&q=%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E6%9C%BA&zhida_source=entity)1 set, communication connection cable (matched according to device interface, such as DB9 serial port cable, Ethernet cable), 1 laptop (installed with detection tool software).
+
+Backup devices: USB flash drive (used for backing up touch screens and PLC programs), backup communication cable (to prevent existing line failures).
+
