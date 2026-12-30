@@ -1,0 +1,3 @@
+<https://zhuanlan.zhihu.com/p/712843134>
+http://weixin.qq.com/r/U0gPF\_XEorjdraF09x1B (QR code automatic recognition)
+As shown in the above figure, the product supports data transmission through Ethernet cables, mqtt、[TCP UDP](https://zhida.zhihu.com/search?content_id=246540149&content_type=Article&match_order=1&q=TCP+UDP&zhida_source=entity)Wait for Protocol to report the data. Integrate with designated software systems, such as[ERP](https://zhida.zhihu.com/search?content_id=246540149&content_type=Article&match_order=1&q=ERP&zhida_source=entity),MES，[DCS](https://zhida.zhihu.com/search?content_id=246540149&content_type=Article&match_order=1&q=DCS&zhida_source=entity)wait
