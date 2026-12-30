@@ -1,0 +1,13 @@
+<https://zhuanlan.zhihu.com/p/689722340>
+[DAQ-IOT](https://zhida.zhihu.com/search?content_id=241402290&content_type=Article&match_order=1&q=DAQ-IOT&zhida_source=entity)As a professional provider of IoT, Data Acquisition, and solution, DAQ IoT, the editor of IoT, would like to introduce the following content and sincerely welcome everyone to discuss and exchange ideas
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/2f/2f292bf5d652faa7.jpg)
+This product can achieve[Distributed PV power generation](https://zhida.zhihu.com/search?content_id=241402290&content_type=Article&match_order=1&q=%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E5%8F%91%E7%94%B5&zhida_source=entity)The data transmission of online monitoring of project operation data and flexible control capability of power generation output Protocol conversion. Can be installed on PV user's PV metering energy meter, PV control switch,[PV Inverter](https://zhida.zhihu.com/search?content_id=241402290&content_type=Article&match_order=1&q=%E5%85%89%E4%BC%8F%E9%80%86%E5%8F%98%E5%99%A8&zhida_source=entity)Side by side.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/6b/6bfdd73e0ad66432.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/2f/2fcde98a4d62e3c9.jpg)
+At present, there are various external interfaces for inverters on the market, such as[CAN](https://zhida.zhihu.com/search?content_id=241402290&content_type=Article&match_order=1&q=CAN&zhida_source=entity)Aviation plugs USB、 Internet ports, etc
+Each factory has diverse communication Protocol, which is different and needs to be updated iteratively. It is necessary to configure communication cables separately, which increases construction and cable costs
+[Fusion terminal](https://zhida.zhihu.com/search?content_id=241402290&content_type=Article&match_order=1&q=%E8%9E%8D%E5%90%88%E7%BB%88%E7%AB%AF&zhida_source=entity)Using HPLC communication
+PV[Protocol Converter](https://zhida.zhihu.com/search?content_id=241402290&content_type=Article&match_order=1&q=%E5%8D%8F%E8%AE%AE%E8%BD%AC%E6%8D%A2%E5%99%A8&zhida_source=entity)Need to be paired with a serial port adapter
+The energy controller needs to adapt to various types of communication Protocol
+4G communication sticks need to be equipped with various converters
+Product reference standard: "Low Voltage Distributed PV Control Service Protocol"
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/c9/c96244ff44020d82.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/90/9069d8920f9fc669.jpg)
