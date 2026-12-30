@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/710840682>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/2a/2a22173714c643f2.jpg)
+If shown, industrial counters are usually[modbusProtocol](https://zhida.zhihu.com/search?content_id=246095915&content_type=Article&match_order=1&q=modbus%E5%8D%8F%E8%AE%AE&zhida_source=entity)It is inconvenient for the upper level software system to perform reverse operations and issue instructions.
+The conversion Gateway provided in the plan can be opened[HTTP POST interface](https://zhida.zhihu.com/search?content_id=246095915&content_type=Article&match_order=1&q=http+post%E6%8E%A5%E5%8F%A3&zhida_source=entity), provide[API call interface](https://zhida.zhihu.com/search?content_id=246095915&content_type=Article&match_order=1&q=api%E8%B0%83%E7%94%A8%E6%8E%A5%E5%8F%A3&zhida_source=entity)Implement reverse counter reset. Provide shift product solutions
