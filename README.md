@@ -713,6 +713,7 @@
 - [Thermal Energy Analysis System Software Hardware Data Acquisition Solution](https://github.com/DAQIOT/blog/blob/main/docs/Thermal%20Energy%20Analysis%20System%20Software%20Hardware%20Data%20Acquisition%20Solution.md)
 - [Thermal energy field, power plant, water, electricity, and instrumentation energy consumpt](https://github.com/DAQIOT/blog/blob/main/docs/Thermal%20energy%20field%2C%20power%20plant%2C%20water%2C%20electricity%2C%20and%20instrumentation%20energy%20consumpt.md)
 - [Three major electricity sources- IEC61850, 60870-5, DL-T64](https://github.com/DAQIOT/blog/blob/main/docs/Three%20major%20electricity%20sources-%20IEC61850%2C%2060870-5%2C%20DL-T64.md)
+- [Tianjin Nuohe Test Tube Label Trigger Photo Collection Case](https://github.com/DAQIOT/blog/blob/main/docs/Tianjin%20Nuohe%20Test%20Tube%20Label%20Trigger%20Photo%20Collection%20Case.md)
 - [Wireless Optical Rotation Speed Sensor - Rotating Equipment Monitoring Tool - High Cost Pe](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20Optical%20Rotation%20Speed%20Sensor%20-%20Rotating%20Equipment%20Monitoring%20Tool%20-%20High%20Cost%20Pe.md)
 - [Wireless Sensor List for Building Environment Monitoring Project](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20Sensor%20List%20for%20Building%20Environment%20Monitoring%20Project.md)
 - [Wireless low-power ultra high precision laser rangefinder - Time history curve](https://github.com/DAQIOT/blog/blob/main/docs/Wireless%20low-power%20ultra%20high%20precision%20laser%20rangefinder%20-%20Time%20history%20curve.md)
