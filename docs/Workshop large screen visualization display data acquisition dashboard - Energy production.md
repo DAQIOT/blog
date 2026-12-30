@@ -1,0 +1,9 @@
+<https://zhuanlan.zhihu.com/p/1916086938546475412>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=258922294&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution Professional provider,[Data Collection IoT](https://zhida.zhihu.com/search?content_id=258922294&content_type=Article&match_order=1&q=%E6%95%B0%E9%87%87%E7%89%A9%E8%81%94%E7%BD%91&zhida_source=entity)editor *daq-iot* Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT data collection solutions, daq-iot, the [data acquisition](https://zhida.zhihu.com/search?content_id=258922294&content_type=Article&match_order=1&q=data+acquisition&zhida_source=entity) and IoT editor, will introduce the following content here and sincerely welcome everyone to discuss and communicate.
+The Kanban data covers energy, production, equipment, and other data, and all data can be displayed on the detail page through penetration. The specific style is designed by the implementer, and the requirements are as follows: 1. Workshop level carousel and multi screen display of all Kanban data:
+Real-time Display and retrieve all video surveillance data of the company;
+Real-time Display all line equipment and production alarm information of the company:
+4. 2.5D dynamic display of the working status and production data of each line;
+5. Devices or systems that need to be connected: all devices collected in this round, Hikvision monitoring system[Production barcode management system](https://zhida.zhihu.com/search?content_id=258922294&content_type=Article&match_order=1&q=%E7%94%9F%E4%BA%A7%E6%9D%A1%E7%A0%81%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F&zhida_source=entity)、 ERP system:
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/5e/5e57495d64991fbf.jpg)
