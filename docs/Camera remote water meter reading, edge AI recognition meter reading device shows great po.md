@@ -1,0 +1,13 @@
+<https://zhuanlan.zhihu.com/p/483702226>
+![图片](https://picx.zhimg.com/v2-74206be179310e0350e76f530c335cf2_1440w.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/95/9593a237bb100d75.jpg)
+The battery powered wireless timed camera meter reading terminal is a terminal launched byShanghai DAQ-IoTTechnology Co., Ltd. for fast meter reading of traditional old mechanical instruments (water meters, electricity meters, gas meters, pressure gauges, etc.) or instruments that cannot communicate directly. The camera terminal takes photos at set time intervals and uploads them to the server for analysis and recognition, obtaining instrument readings. Users can view the original images and recognition result data.
+The terminal is equipped with a long-life lithium battery and supports NB sampling-[IOT](https://zhida.zhihu.com/search?content_id=195620890&content_type=Article&match_order=1&q=IOT&zhida_source=entity)/The LoRa/WiFi communication method can overcome wireless communication obstruction caused by special on-site environments, greatly simplifying on-site deployment time and reducing construction costs.
+The process of pointer instrument recognition is to use some special methods to complete effective area screening and pointer positioning of the instrument. Based on the characteristics of the angle between the line connecting the center of the dial to the center of pointer rotation and the zero scale line of the sub dial, the angle between the zero scale line of the sub dial and the pointer pointing line segment is calculated, and further recognition and judgment are made[Pointer reading](https://zhida.zhihu.com/search?content_id=195620890&content_type=Article&match_order=1&q=%E6%8C%87%E9%92%88%E8%AF%BB%E6%95%B0&zhida_source=entity)The experimental results show that the positioning and recognition algorithm is computationally simple, has high accuracy, and overcomes the influence of random dial angle tilt on the reading recognition algorithm.
+Power supply method: 3.6V long-life lithium battery power supply (non rechargeable)
+Battery capacity: 9000mAh
+Power consumption: current less than 200mA
+Standby current: less than 5uA
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ca/caf42e618ced063f.jpg)
+[](https://vdn3.vzuu.com/HD/eec61e98-9cf4-11ec-a314-3616b92d46df-v4_t10000011-wdgFg8qdy9.mp4?auth_key=1798537392-0-0-786506f7ca11651dcdbc5a92dac7b692&bu=09fd86c2&c=avc.0.0&disable_local_cache=1&expiration=1798537392&f=mp4&pu=da4bec50&v=tx&pp=ChMxNDAxNjIzODY1NzM5NTc5MzkyGGMiC2ZlZWRfY2hvaWNlMhMxMzY5MDA1NjA4NTk5OTA0MjU3PXu830Q%3D&pf=Web&pt=zhihu)
+![](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/df/df3e2914b8f7d55e.jpg)
+00:05
