@@ -1,0 +1,3 @@
+<https://zhuanlan.zhihu.com/p/624579921>
+Reference link:[Dlt645 Protocol electric meter Protocol is connected to PLC or SCADA configuration software systems (converted to Modbus) to achieve intranet monitoring technology solution. SCADA docking service collection (PLC docking to Modbus Protocol)\_](https://link.zhihu.com/?target=https%3A//blog.csdn.net/qq_15627707/article/details/120185567)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/76/762f2a0ede542dfb.jpg)
