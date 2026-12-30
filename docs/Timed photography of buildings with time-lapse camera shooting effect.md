@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/655055090>
+As a professional provider of IoT, Data Acquisition, and solution, Shucai IoT*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+4K high-definition solar powered timed camera, controlled by a photosensitive switch for power on and off. It works with electricity during the day and saves energy when powered off at night. Used for capturing the construction process of buildings outdoors at regular intervals, the photos are uploaded through 4G or WiFi at regular intervals[FTP server](https://zhida.zhihu.com/search?content_id=233696447&content_type=Article&match_order=1&q=FTP%E6%9C%8D%E5%8A%A1%E5%99%A8&zhida_source=entity)
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/58/58bb7dad964ede5f.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ae/ae562fe170c8aa3c.jpg)
