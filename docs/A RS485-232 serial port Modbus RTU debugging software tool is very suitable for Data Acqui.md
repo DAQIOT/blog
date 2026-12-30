@@ -1,0 +1,6 @@
+<https://zhuanlan.zhihu.com/p/433594526>
+The interface of the software is as follows:
+support[Modbus devices](https://zhida.zhihu.com/search?content_id=184483893&content_type=Article&match_order=1&q=modbus%E8%AE%BE%E5%A4%87&zhida_source=entity)Read and write operations, including device address, function code[register address](https://zhida.zhihu.com/search?content_id=184483893&content_type=Article&match_order=1&q=%E5%AF%84%E5%AD%98%E5%99%A8%E5%9C%B0%E5%9D%80&zhida_source=entity)The number of registers is displayed, which is easy to understand and suitable for beginners and engineers to debug and test Modbus devices.
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/45/457abe93fbd13fea.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/78/782c102a9da4e67b.jpg)
+The address in the software input box is represented in decimal format.
+Software documentation link:[Modbus debugging software](https://link.zhihu.com/?target=https%3A//item.taobao.com/item.htm%3Fspm%3D2013.1.w4023-22046134747.13.78237aa4rDcDmc%26id%3D651715548947)

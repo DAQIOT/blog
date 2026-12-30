@@ -50,6 +50,7 @@
 - [5g-multi-in-one-communication-terminal-agc-avc-main-station-access-wireless-communication-encryption-chip-remote-transmission---dlt634.6104](https://github.com/DAQIOT/blog/blob/main/docs/5g-multi-in-one-communication-terminal-agc-avc-main-station-access-wireless-communication-encryption-chip-remote-transmission---dlt634.6104.md)
 - [840D machine tool CNC system acquisition scheme](https://github.com/DAQIOT/blog/blob/main/docs/840D%20machine%20tool%20CNC%20system%20acquisition%20scheme.md)
 - [A CRC16-32 (cyclic redundancy check) calculation tool](https://github.com/DAQIOT/blog/blob/main/docs/A%20CRC16-32%20%28cyclic%20redundancy%20check%29%20calculation%20tool.md)
+- [A RS485-232 serial port Modbus RTU debugging software tool is very suitable for Data Acqui](https://github.com/DAQIOT/blog/blob/main/docs/A%20RS485-232%20serial%20port%20Modbus%20RTU%20debugging%20software%20tool%20is%20very%20suitable%20for%20Data%20Acqui.md)
 - [A design scheme for a current signal transformer with RS485 serial communication - support](https://github.com/DAQIOT/blog/blob/main/docs/A%20design%20scheme%20for%20a%20current%20signal%20transformer%20with%20RS485%20serial%20communication%20-%20support.md)
 - [A lithium battery powered interval timed capture photo camera](https://github.com/DAQIOT/blog/blob/main/docs/A%20lithium%20battery%20powered%20interval%20timed%20capture%20photo%20camera.md)
 - [A non-contact infrared meter reading device](https://github.com/DAQIOT/blog/blob/main/docs/A%20non-contact%20infrared%20meter%20reading%20device.md)
