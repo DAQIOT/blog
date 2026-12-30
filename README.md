@@ -77,6 +77,7 @@
 - [Application case of specialized software for data acquisition IoT instrument recognition i](https://github.com/DAQIOT/blog/blob/main/docs/Application%20case%20of%20specialized%20software%20for%20data%20acquisition%20IoT%20instrument%20recognition%20i.md)
 - [Application of Wireless Infrared Temperature Measurement in Wind Turbine Monitoring](https://github.com/DAQIOT/blog/blob/main/docs/Application%20of%20Wireless%20Infrared%20Temperature%20Measurement%20in%20Wind%20Turbine%20Monitoring.md)
 - [As a senior, is a robotic vacuum cleaner worth buying- Share your real experience and win](https://github.com/DAQIOT/blog/blob/main/docs/As%20a%20senior%2C%20is%20a%20robotic%20vacuum%20cleaner%20worth%20buying-%20Share%20your%20real%20experience%20and%20win.md)
+- [Atlas Copco](https://github.com/DAQIOT/blog/blob/main/docs/Atlas%20Copco.md)
 - [Atlas air compressor Data Acquisition Protocol conversion GatewayRemote Monitoringstart st](https://github.com/DAQIOT/blog/blob/main/docs/Atlas%20air%20compressor%20Data%20Acquisition%20Protocol%20conversion%20GatewayRemote%20Monitoringstart%20st.md)
 - [CNC Machine Tool Tools Data Acquisition](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20Machine%20Tool%20Tools%20Data%20Acquisition.md)
 - [CNC Siemens Mitsubishi Fanuc Machine Tool Data Acquisition Monitoring Parameters Workshop Equipment Internet](https://github.com/DAQIOT/blog/blob/main/docs/CNC%20Siemens%20Mitsubishi%20Fanuc%20Machine%20Tool%20Data%20Acquisition%20Monitoring%20Parameters%20Workshop%20Equipment%20Internet.md)
