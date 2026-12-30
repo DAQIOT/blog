@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/675207887>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/d2/d2651cae2206159d.jpg)
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=238176000&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution Professional provider, data acquisition IoT editor[daq-iot](https://zhida.zhihu.com/search?content_id=238176000&content_type=Article&match_order=1&q=daq-iot&zhida_source=entity)Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas
+Data can be automatically collected and stored in a database through the instrument's serial or network port. Used as a data backup record. It is also possible to remotely view web pages on mobile phones or computers.
