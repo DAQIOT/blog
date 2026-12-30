@@ -1,0 +1,14 @@
+<https://zhuanlan.zhihu.com/p/700680240>
+As a professional provider of IoT, Data Acquisition, and solution, Daq iot, the editor of IoT, would like to introduce the following content and sincerely welcome everyone to discuss and exchange ideas
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/f4/f435885e11706568.jpg)![图片](https://picx.zhimg.com/v2-c3d0d3d193e7772ac686296c25709c6d_1440w.jpg)![图片](https://picx.zhimg.com/v2-f12d7ea572aa56d24a03b9ba7e0ccd8a_1440w.jpg)![图片](https://picx.zhimg.com/v2-04d2b441563ecd8acb1b4a2354bf382b_1440w.jpg)
+Pt100/[Pt1000](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=Pt1000&zhida_source=entity) Thermal resistance conversion to standard [Modbus TCP](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=Modbus+TCP&zhida_source=entity) Protocol
+● Supports TCP Server, UDP, [MQTT](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=MQTT&zhida_source=entity) Waiting for communication Protocol
+● Built in web page function, data can be queried through web pages
+Wide power supply range: 8~32VDC
+High reliability, easy programming, and easy application
+● Standards [DIN35 rail installation](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=DIN35+%E5%AF%BC%E8%BD%A8%E5%AE%89%E8%A3%85&zhida_source=entity)Convenient centralized wiring
+Users can set module IP addresses and other parameters on the webpage
+Low cost, small size, modular design
+● Dimensions: 79 x 69.5x 25mm
+[Modbus RTU](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=Modbus+RTU&zhida_source=entity) Standard Modbus RTU communication Protocol. Modbus RTU uses binary format to transmit data and utilizes[Serial communication Protocol](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=%E4%B8%B2%E8%A1%8C%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE&zhida_source=entity)(such as RS-232 or RS-485) for data transmission. It is usually used to connect different manufacturers[Programmable Logic Controller](https://zhida.zhihu.com/search?content_id=243837185&content_type=Article&match_order=1&q=%E5%8F%AF%E7%BC%96%E7%A8%8B%E9%80%BB%E8%BE%91%E6%8E%A7%E5%88%B6%E5%99%A8&zhida_source=entity)（PLC）、Sensor、 Actuators and other automation equipment.
+Modbus TCP standard Modbus TCP communication Protocol. Modbus TCP uses Ethernet as the physical layer and employs TCP/IP Protocol stack for data transmission. It is commonly used to connect programmable logic controllers (PLCs), actuators, and other automation equipment from different manufacturers.
