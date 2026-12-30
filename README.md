@@ -465,6 +465,7 @@
 - [Network Solution for Scolo Air Compressor Data Acquisition Remote Monitoring](https://github.com/DAQIOT/blog/blob/main/docs/Network%20Solution%20for%20Scolo%20Air%20Compressor%20Data%20Acquisition%20Remote%20Monitoring.md)
 - [Network controlled tri color alarm light](https://github.com/DAQIOT/blog/blob/main/docs/Network%20controlled%20tri%20color%20alarm%20light.md)
 - [Network-Serial Port Reading Scheme for Jieman-Keli-Mettler Toledo Weighing Electronic Hang](https://github.com/DAQIOT/blog/blob/main/docs/Network-Serial%20Port%20Reading%20Scheme%20for%20Jieman-Keli-Mettler%20Toledo%20Weighing%20Electronic%20Hang.md)
+- [New Atlas air compressor acquisition scheme- DAQ ‑ GPAMmodbus air compressor](https://github.com/DAQIOT/blog/blob/main/docs/New%20Atlas%20air%20compressor%20acquisition%20scheme-%20DAQ%20%E2%80%91%20GPAMmodbus%20air%20compressor.md)
 - [New energy station side infrared centralized meter reading scheme - Data Acquisition](https://github.com/DAQIOT/blog/blob/main/docs/New%20energy%20station%20side%20infrared%20centralized%20meter%20reading%20scheme%20-%20Data%20Acquisition.md)
 - [Non invasive passive wireless power Sensor](https://github.com/DAQIOT/blog/blob/main/docs/Non%20invasive%20passive%20wireless%20power%20Sensor.md)
 - [OPC UA DA Industrial Data AcquisitionProtocolConversion SoftwareGateway- https-server-MQTT-rest API Client](https://github.com/DAQIOT/blog/blob/main/docs/OPC%20UA%20DA%20Industrial%20Data%20AcquisitionProtocolConversion%20SoftwareGateway-%20https-server-MQTT-rest%20API%20Client.md)
