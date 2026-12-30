@@ -1,0 +1,3 @@
+<https://zhuanlan.zhihu.com/p/2004917225304396460>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/8a/8a594734eaa85447.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/28/280b8cd1422a9319.jpg)![图片](https://picx.zhimg.com/v2-ab9957ac7ba99d3344690ba5c3454f2f_1440w.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/39/39acc94694846e28.jpg)
+Workshop water consumption collection/[External clamp type ultrasonic flow rate](https://zhida.zhihu.com/search?content_id=270246061&content_type=Article&match_order=1&q=%E5%A4%96%E5%A4%B9%E5%BC%8F%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%B5%81%E9%87%8F&zhida_source=entity)/Energy meter, on-site installation
