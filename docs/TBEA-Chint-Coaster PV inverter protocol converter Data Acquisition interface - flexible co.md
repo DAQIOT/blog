@@ -1,0 +1,7 @@
+<https://zhuanlan.zhihu.com/p/712243009>
+as[IoTData Acquisition](https://zhida.zhihu.com/search?content_id=246407003&content_type=Article&match_order=1&q=%E7%89%A9%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)solution Professional provider, data acquisition IoT*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/0b/0b451d8b516081df.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/93/9375390dde53b60c.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/9a/9a3d7928216ebace.jpg)
+Collect data and support installation[mqtt](https://zhida.zhihu.com/search?content_id=246407003&content_type=Article&match_order=1&q=mqtt&zhida_source=entity)/DLT645, DLT698.45, etc. Protocol are uploaded to designated platforms or software systems.
+provide[PV Monitoring](https://zhida.zhihu.com/search?content_id=246407003&content_type=Article&match_order=1&q=%E5%85%89%E4%BC%8F%E7%9B%91%E6%8E%A7&zhida_source=entity)Data Acquisition Overall solution
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/7f/7fa8ecf73aa2eaa5.jpg)
+For details, please refer to the official website of our designated platform. provide[Weak current monitoring](https://zhida.zhihu.com/search?content_id=246407003&content_type=Article&match_order=1&q=%E5%BC%B1%E7%94%B5%E7%9B%91%E6%8E%A7&zhida_source=entity)Plan
