@@ -1,0 +1,4 @@
+<https://zhuanlan.zhihu.com/p/15636235497>
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/ca/cafd69798d768fdb.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/3f/3f40f8db798ef5ef.jpg)
+1. implement[Data Acquisition](https://zhida.zhihu.com/search?content_id=252150019&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&zhida_source=entity)The final presentation focuses on the collected data fields. The customer mainly reflects the total electricity consumption, and other electricity consumption information is not pushed. An example of docking with the customer data platform is provided
+It can collect multiple energy parameters such as positive and negative peaks, flat valleys, etc. of the electricity meter.
