@@ -1,0 +1,22 @@
+<https://zhuanlan.zhihu.com/p/26835181913>
+As a professional provider of IoT, Data Acquisition, and solution, Shucai IoT*Editor daq iot*Here is an introduction to the following content, and we sincerely welcome everyone to discuss and exchange ideas.
+As a professional provider of IoT data collection solutions, daq-iot, the [data acquisition](https://zhida.zhihu.com/search?content_id=254389813&content_type=Article&match_order=1&q=data+acquisition&zhida_source=entity) and IoT editor, will introduce the following content here and sincerely welcome everyone to discuss and communicate.
+Related software name:[General Industrial Data Acquisition System](https://zhida.zhihu.com/search?content_id=254389813&content_type=Article&match_order=1&q=%E9%80%9A%E7%94%A8%E5%B7%A5%E4%B8%9A%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E7%B3%BB%E7%BB%9F&zhida_source=entity) DAQ for IIOT
+The DAQ for IIOT Universal Industrial Data Acquisition system is a set of equipment and management software running on the Edge Computing machine, mainly used for data acquisition, control, storage, query, display, and upload of various instruments and equipment (PLC, injection molding machine, CNC machine, electric meter, flow meter, etc.).
+The main functions of the system include:
+Flexible transmission configuration (links, storage, devices, factors, upload services)
+Data Acquisition and upload
+Real-time Monitoring (device, upload)
+Alarm configuration and monitoring
+Data storage and querying (tables, charts[Web API](https://zhida.zhihu.com/search?content_id=254389813&content_type=Article&match_order=1&q=Web+API&zhida_source=entity)）
+Configuration and visualization design
+User and permission management
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/7c/7c72d8d7edd0c6a4.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/94/94def3baa380a55a.jpg)
+[IEC 60870-5-102](https://zhida.zhihu.com/search?content_id=254389813&content_type=Article&match_order=1&q=IEC+60870-5-102&zhida_source=entity) The supporting standard for the cumulative measurement of transmitted electrical energy in the power system is formulated based on the basic standard IEC 60870-5, which adopts [FT1.2 Asynchronous Byte Transfer](https://zhida.zhihu.com/search?content_id=254389813&content_type=Article&match_order=1&q=FT1.2%E5%BC%82%E6%AD%A5%E5%BC%8F%E5%AD%97%E8%8A%82%E4%BC%A0%E8%BE%93&zhida_source=entity)The frame format has made many specific regulations and definitions for the physical layer, link layer, application layer, and user process. The purpose of formulating this supporting standard is to adapt to the electricity market, meet the needs of the electricity metering system for transmitting accumulated energy, and achieve interchangeability and interoperability between data terminals for transmitting accumulated energy in the power system. If the main station in the electricity billing system directly accesses the energy accumulation meter through a modem or network to read the energy accumulation meter, the energy accumulation meter should provide an interface for the transmission protocol specified in this standard.
+3.2 Integrated total of electrical energy; Counter reading: Accumulate a power quantity over time.
+3.3, Accumulated Electric Energy[Data terminal equipment](https://zhida.zhihu.com/search?content_id=254389813&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E7%BB%88%E7%AB%AF%E8%AE%BE%E5%A4%87&zhida_source=entity)(Integrated total data terminal equipment): This device refreshes the accumulated amount of electricity exchanged at the power flow transmission point and transmits this information to a remote location. 3.4 Record address of integration period: an identifier for a specific cumulative period.
+3.5 Standard Date:
+The release date of the supporting standards. 3.6 Verification (signature) of data protection for accumulated energy measurement: The modulo 256 arithmetic sum of all octets of accumulated energy measurement and their corresponding identification fields. 3.7 Control Direction
+The transmission direction from the control station (main station) to the controlled station (sub station).
+Monitoring Direction 3.8: The transmission direction from the controlled station (substation) to the control station (main station).
+![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/fe/fe97b3182371da0d.jpg)![图片](https://cdn.jsdelivr.net/gh/DAQIOT/blog-images@main/img/d4/d4a8318661724893.jpg)
